@@ -1,38 +1,186 @@
-# Lesson 1 - HTML Basics I
+# Lesson 2 - Linking JavaScript Files to HTML 🖥️
 
 ## Learning Objectives
 
-- Learn the basics of HTML
+- Understand the different ways to link JavaScript files to an HTML document.
+- Learn the best practices for linking JavaScript files for optimal performance.
 
-## About Hypertext Markup Language (HTML)
+## Linking JavaScript Files to HTML 🤔
+
+JavaScript files can be linked to an HTML document in several ways: inline, internal, and external. Each method has its own use cases and best practices.
+
+### Inline JavaScript
+
+Inline JavaScript is written directly within an HTML element using event attributes like `onclick`, `onchange`, etc.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inline JavaScript Example</title>
+</head>
+<body>
+    <button onclick="alert('Button clicked!')">Click Me</button>
+</body>
+</html>
+```
+
+```html
+<button onclick="alert('Button clicked!')">Click Me</button>
+```
+
+This line creates a button element. The onclick attribute is an inline JavaScript event handler that triggers a JavaScript function when the button is clicked. In this case, it displays an alert box with the message "Button clicked!". Don't worry about understanding the onclick attribute for now, we will cover event listeners later in the module.
+
+### Internal JavaScript
+
+Internal JavaScript is placed within a `<script>` tag inside the `<head>` or `<body>` section of the HTML document. This is useful for small scripts or page-specific code.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internal JavaScript Example</title>
+    <script>
+        function greet() {
+            alert('Hello, World!');
+        }
+    </script>
+</head>
+<body>
+    <button onclick="greet()">Click Me</button>
+</body>
+</html>
+```
+
+#### Explanation:
+
+#### Internal JavaScript:
+- JavaScript code (`function greet() { alert('Hello, World!'); }`) is embedded directly within the `<script>` tags inside the `<head>` section.
+- This method is suitable for small scripts or functions specific to the current page, keeping the HTML document tidy and self-contained.
+
+#### Button Behavior:
+- When the "Click Me" button is clicked, the `onclick` event triggers the `greet()` function.
+- The `greet()` function executes the `alert('Hello, World!');` statement, displaying an alert dialog with the message "Hello, World!".
+
+This approach allows for easy management of JavaScript functionality within a single HTML file, ideal for simple interactive elements and events.
 
 
-HTML, which stands for Hypertext Markup Language, is the standard markup language used to create and design web pages. It provides the structure and content of web pages by using a system of tags and attributes. 
+### External JavaScript
 
-HTML documents consist of a series of elements, each enclosed in opening and closing tags, which define the structure and semantics of the content.
+External JavaScript is written in a separate `.js` file and linked to the HTML document using the `<script>` tag with the `src` attribute. This method is preferred for larger scripts and reusability. You are expected to use this method for your projects.
 
-HTML elements can include headings, paragraphs, lists, links, images, forms, and more. These elements can be styled using CSS (Cascading Style Sheets) to enhance the visual appearance of the web page.
+**script.js:**
 
-HTML is a cornerstone technology for building websites and is supported by all modern web browsers. It is constantly evolving, with new features and standards being introduced regularly to accommodate the changing needs of web development.
+```javascript
+function greet() {
+    alert('Hello, World!');
+}
+```
 
-Learning HTML is essential for anyone interested in web development, as it forms the foundation upon which all web pages are built. With HTML, developers can create rich, interactive, and accessible web experiences that can be viewed and interacted with by users worldwide.
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>External JavaScript Example</title>
+    <script src="script.js"></script>
+</head>
+<body>
+    <button onclick="greet()">Click Me</button>
+</body>
+</html>
+```
 
+### Best Practices for Linking JavaScript Files
 
-### Learn More
+#### Placing `<script>` Tags
 
-Learn the bascics of HTML by completeing STEP 1 - STEP 5 of building a Cat Photo App.
+1. **In the `<head>` Section**:
 
-- [STEP 1](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-1)
-- [STEP 2](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-2)
-- [STEP 3](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-3)
-- [STEP 4](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-4)
-- [STEP 5](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-5)
+    Scripts in the `<head>` section are loaded and executed before the HTML body is parsed. This can delay the rendering of the page.
 
-### NOTE:
-- After completing a step, you can navigate to the next step on the freecodecamp platform by clicking on the `Submit and go to next challenge`
-- Ensure you have a good understanding of each step. These are the foundations you need to become a proficient developer.
-- You can take notes as you progress through the steps. There is nothing as good as the old "pen on paper"😉.
+    ```html
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Script in Head</title>
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <h1>Hello, World!</h1>
+    </body>
+    </html>
+    ```
 
-### You are becoming a HTML SHEro! 🌟 You can move to the next lesson 😊
+2. **At the End of the `<body>` Section**:
 
+    Placing scripts at the end of the `<body>` ensures the HTML is fully loaded before the script is executed, improving page load times.
 
+    ```html
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Script at End of Body</title>
+    </head>
+    <body>
+        <h1>Hello, World!</h1>
+        <script src="script.js"></script>
+    </body>
+    </html>
+    ```
+
+3. **Using the `async` Attribute**:
+
+    The `async` attribute loads the script asynchronously with the rest of the page, not blocking HTML parsing. It executes as soon as it's loaded.
+
+    ```html
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Async Script</title>
+        <script src="script.js" async></script>
+    </head>
+    <body>
+        <h1>Hello, World!</h1>
+    </body>
+    </html>
+    ```
+
+4. **Using the `defer` Attribute**:
+
+    The `defer` attribute also loads the script asynchronously but ensures it executes after the HTML is fully parsed.
+
+    ```html
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Defer Script</title>
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <h1>Hello, World!</h1>
+    </body>
+    </html>
+    ```
+
+### External JavaScript with Multiple Files
+
+You can link multiple JavaScript files to a single HTML document. The order of linking matters, as scripts are executed in the order they are linked.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiple Scripts</title>
+    <script src="script1.js" defer></script>
+    <script src="script2.js" defer></script>
+</head>
+<body>
+    <h1>Hello, World!</h1>
+</body>
+</html>
+```
+## Learn More
+
+Watch this [Adding JavaScript to a Web Page](https://www.youtube.com/watch?v=hdI2bqOjy3c) tutorial to see it in action!.
+
+### You're on your way to mastering JavaScript file linking! 🚀 Keep coding and experimenting! 💻

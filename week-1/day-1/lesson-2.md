@@ -1,30 +1,31 @@
-# Lesson 2 - HTML Basics II
+# Lesson 3 - Using Console in Chrome Developer Tools 🛠️
 
 ## Learning Objectives
 
-- Learn the basics of HTML
+- Understand the purpose and benefits of using the console in Chrome Developer Tools.
+- Learn essential commands and techniques for debugging JavaScript using the console.
 
+## Using Console in Chrome Developer Tools 🤔
 
-### Learn More
+The console in Chrome Developer Tools is a powerful feature that allows developers to interact with their JavaScript code, debug issues, and test expressions. It provides a way to log information, inspect JavaScript objects, and execute commands directly in the browser.
 
-Learn the basics of HTML by completeing STEP 6 - STEP 15 of building a Cat Photo App.
+### Opening the Console
 
-- [STEP 6](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-6)
-- [STEP 7](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-7)
-- [STEP 8](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-8)
-- [STEP 9](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-9)
-- [STEP 10](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-10)
-- [STEP 11](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-11)
-- [STEP 12](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-12)
-- [STEP 13](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-13)
-- [STEP 14](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-14)
-- [STEP 15](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-15)
+To open the console:
+1. Right-click on any part of a webpage.
+2. Select "Inspect" or press `Ctrl+Shift+I` (Windows/Linux) or `Cmd+Option+I` (Mac).
+3. Navigate to the "Console" tab in the developer tools panel.
 
-### NOTE:
-- After completing a step, you can navigate to the next step on the freecodecamp platform by clicking on the `Submit and go to next challenge`
-- Ensure you have a good understanding of each step. These are the foundations you need to become a proficient developer.
-- You can take notes as you progress through the steps. There is nothing as good as the old "pen on paper"😉.
+### Basic Console Commands
 
-### You are becoming a HTML SHEro! 🌟 You can move to the next lesson 😊
+#### Logging Messages
 
+You can log messages to the console using `console.log()`:
 
+```javascript
+console.log('Hello, Console!');
+```
+
+## Learn More
+
+Watch this [The Browser Console](https://www.youtube.com/watch?v=hdI2bqOjy3c) tutorial to see it in action!.
