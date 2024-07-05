@@ -1,9 +1,5 @@
 # Lesson 4 - Understanding Functions in JavaScript 🎯
 
-<div style="text-align:center;">
-    <img src="https://www.freecodecamp.org/news/content/images/2022/07/functions.png" alt="Functions in JavaScript" style="width:30%;">
-</div>
-
 ## Learning Objectives
 
 - Understand what functions are and their importance in JavaScript programming.
