@@ -1,88 +1,102 @@
-# Lesson 5 - Understanding Arrow Functions in JavaScript 🚀
+# Lesson 6 - Mastering `map`, `filter`, and `reduce` Methods in JavaScript 🌐
 
 ## Learning Objectives
 
-- Understand what arrow functions are and their syntax.
-- Learn how to use arrow functions with and without parameters.
-- Recognize the differences between arrow functions and traditional functions.
+- Understand what `map`, `filter`, and `reduce` methods are and their syntax.
 
-## Introduction to Arrow Functions 🎯
+- Learn how to use these methods to manipulate arrays.
 
-Arrow functions provide a more concise syntax for writing functions in JavaScript. They are particularly useful for shorter functions.
+- Recognize the differences and use cases for each method.
 
-### Arrow Function Syntax
+## Introduction to `map`, `filter`, and `reduce` Methods 🧠
 
-Arrow functions are defined using the `=>` syntax.
+The `map`, `filter`, and `reduce` methods are powerful array methods in JavaScript. They allow for efficient manipulation and transformation of arrays.
 
-```javascript
-const greet = () => {
-    console.log('Hello, World!');
-};
-```
-#### Explanation:
+### `map` Method
 
-#### Arrow Function:
-- The `greet` constant holds an arrow function defined as `() => { ... }`.
-- It can be called using `greet()`, executing the code block that logs `'Hello, World!'` to the console.
-
-#### Arrow Function with Parameters:
-- Arrow functions can accept parameters similarly to regular functions.
+The `map` method creates a new array populated with the results of calling a provided function on every element in the calling array.
 
 ```javascript
-const add = (a, b) => {
-    return a + b;
-};
 
-let result = add(3, 5); // Here, 3 and 5 are arguments passed to parameters a and b.
-console.log(result); // Output: 8
+const numbers = [1, 2, 3, 4];
+
+const doubled = numbers.map(num => num * 2);
+
+console.log(doubled); // Output: [2, 4, 6, 8]
+
 ```
 
 #### Explanation:
 
-#### Arrow Function with Parameters:
-- The `add` constant holds an arrow function that accepts two parameters, `a` and `b`.
-- When `add(3, 5)` is called, it returns the sum of `3` and `5`.
+#### `map` Method:
 
-#### Concise Arrow Function Syntax:
-- For functions with a single expression, you can omit the `return` keyword and curly braces.
+- The `numbers` array contains the original numbers.
+
+- The `doubled` array is created by mapping each number to its double using the `map` method.
+
+- Each element in `numbers` is passed to the arrow function `num => num * 2`, resulting in a new array of doubled values.
+
+### `filter` Method
+
+The `filter` method creates a new array with all elements that pass the test implemented by the provided function.
 
 ```javascript
-const add = (a, b) => a + b;
+
+const numbers = [1, 2, 3, 4];
+
+const greaterThanTwo = numbers.filter(num => num > 2);
+
+console.log(greaterThanTwo); // Output: [3, 4]
+
 ```
 
 #### Explanation:
 
-- This syntax allows for a more concise way to write functions that simply return an expression.
+#### `filter` Method:
 
-#### Arrow Function Without Parameters:
-- If an arrow function does not take any parameters, you can use empty parentheses `()`.
+- The `numbers` array contains the original numbers.
+
+- The `greaterThanTwo` array is created by filtering out numbers less than or equal to 2 using the `filter` method.
+
+- Each element in `numbers` is passed to the arrow function `num => num > 2`, resulting in a new array of numbers greater than 2.
+
+### `reduce` Method
+
+The `reduce` method executes a reducer function (that you provide) on each element of the array, resulting in a single output value.
 
 ```javascript
-const greet = () => console.log('Hello, World!');
-greet(); // Output: Hello, World!
+
+const numbers = [1, 2, 3, 4];
+
+const sum = numbers.reduce((total, num) => total + num, 0);
+
+console.log(sum); // Output: 10
+
 ```
 
 #### Explanation:
 
-- The `greet` function takes no parameters and logs `'Hello, World!'` to the console.
+#### `reduce` Method:
 
-### Differences Between Arrow Functions and Traditional Functions
+- The `numbers` array contains the original numbers.
 
-#### Syntax:
-- Arrow functions provide a shorter and more concise syntax.
+- The `sum` variable is created by reducing the array to a single value, which is the sum of all elements.
 
-#### Constructors:
-- Arrow functions cannot be used as constructors and will throw an error when used with `new`.
+- The `reduce` method takes a reducer function `(total, num) => total + num` and an initial value `0`.
 
-### Why Arrow Functions Matter
+- The reducer function accumulates each value into `total`, resulting in the final sum.
 
-- Arrow functions provide a more concise and readable syntax. They are particularly useful in certain contexts like callbacks and functional programming.
+### Why `map`, `filter`, and `reduce` Matter
+
+- These methods provide a concise and functional way to manipulate arrays.
+
+- They help in writing cleaner and more readable code.
+
+- They are essential tools for functional programming in JavaScript.
 
 ## Learn More
 
-Watch these videos for a better understanding of Arrow Functions:
-- [Arrow Functions Explained](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-- [Using Arrow Functions in JavaScript](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-- Read more about arrow functions on [W3Schools](https://www.w3schools.com/js/js_arrow_function.asp).
+Watch [Map, Filter & Reduce EXPLAINED in JavaScript](https://www.youtube.com/watch?v=8MoElay6dWU) for a better understanding of `map`, `filter`, and `reduce` methods:
 
-### You're on your way to mastering arrow functions in JavaScript! 🚀 Practice creating and using arrow functions to enhance your coding skills! 💻
+
+### You're on your way to mastering array manipulation in JavaScript! 🚀 Practice using `map`, `filter`, and `reduce` to enhance your coding skills! 💻
