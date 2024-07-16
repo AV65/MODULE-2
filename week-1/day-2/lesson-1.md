@@ -17,11 +17,11 @@ The DOM is an object-oriented representation of the web page, which can be modif
 - Watch [Introduction to the DOM](https://www.youtube.com/watch?v=VIDEO_ID_HERE) to learn more.
 
 
-### Selecting Elements
+## Selecting Elements
 
 You can use various methods to select elements from the DOM:
 
-#### `getElementById`
+### `getElementById`
 
 Selects a single element by its ID.
 
@@ -32,13 +32,16 @@ Selects a single element by its ID.
     <h1 id="title">Hello, World!</h1>
     <script>
         const title = document.getElementById('title');
-        console.log(title.textContent); // Output: Hello, World!
+        console.log(title); // Output: <h1 id="title">Hello, World!</h1>
     </script>
 </body>
 </html>
 ```
 
-#### `getElementsByClassName`
+- Watch [Introduction to the DOM](https://www.youtube.com/watch?v=VIDEO_ID_HERE) to learn more.
+
+
+### `getElementsByClassName`
 
 Selects all elements with a specified class name.
 
@@ -56,7 +59,7 @@ Selects all elements with a specified class name.
 </html>
 ```
 
-#### `getElementsByTagName`
+### `getElementsByTagName`
 
 Selects all elements with a specified tag name.
 
@@ -74,24 +77,56 @@ Selects all elements with a specified tag name.
 </html>
 ```
 
-#### `querySelector`
+### `querySelector`
 
-Selects the first element that matches a specified CSS selector.
+Selects the first element that matches a specified CSS selector. This method is recommended because it can used to get elements based on ID, ClassName or TagName.
+
+#### By ID:
 
 ```html
 <!DOCTYPE html>
 <html>
 <body>
-    <h1 class="title">Hello, World!</h1>
-    <script>
-        const title = document.querySelector('.title');
-        console.log(title.textContent); // Output: Hello, World!
-    </script>
+    <h1 id="title">Hello, World!</h1>
+    <script>
+        const title = document.querySelector('#title');
+        console.log(title); // Output:  <h1 id="title">Hello, World!</h1>
+    </script>
 </body>
 </html>
 ```
 
-#### `querySelectorAll`
+#### By Class Name:
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h1 class="title">Hello, World!</h1>
+    <script>
+        const title = document.querySelector('.title');
+        console.log(title); // Output: <h1 class="title">Hello, World!</h1>
+    </script>
+</body>
+</html>
+```
+
+#### By Tag Name:
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Hello, World!</h1>
+    <script>
+        const title = document.querySelector('h1');
+        console.log(title.textContent); // Output: Hello, World!
+    </script>
+</body>
+</html>
+```
+
+### `querySelectorAll`
 
 Selects all elements that match a specified CSS selector.
 
@@ -99,15 +134,18 @@ Selects all elements that match a specified CSS selector.
 <!DOCTYPE html>
 <html>
 <body>
-    <p class="text">First paragraph.</p>
-    <p class="text">Second paragraph.</p>
-    <script>
-        const texts = document.querySelectorAll('.text');
-        console.log(texts.length); // Output: 2
-    </script>
+    <p class="text">First paragraph.</p>
+    <p class="text">Second paragraph.</p>
+    <script>
+        const texts = document.querySelectorAll('.text');
+        console.log(texts.length); // Output: 2
+    </script>
 </body>
 </html>
 ```
+
+- Watch [The Query Selector](https://www.youtube.com/watch?v=VIDEO_ID_HERE) to learn more.
+
 
 ### Manipulating Elements
 
@@ -115,17 +153,46 @@ You can manipulate elements by changing their content, style, or attributes.
 
 #### Changing Content
 
+Using `textContent`:
+
 ```html
 <!DOCTYPE html>
 <html>
 <body>
-    <h1 id="title">Hello, World!</h1>
-    <script>
-        const title = document.getElementById('title');
-        title.textContent = 'Hello, JavaScript!';
-    </script>
+    <h1 id="title">Hello, World!</h1>
+    <script>
+        const title = document.getElementById('title');
+        title.textContent = 'Hello, JavaScript!';
+    </script>
 </body>
 </html>
+```
+
+Result:
+
+```html
+<h1 id="title">Hello, JavaScript!</h1>
+```
+
+Using `innerHTML`:
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h1 id="title">Hello, World!</h1>
+    <script>
+        const title = document.getElementById('title');
+        title.innerHTML = '<span>Hello, JavaScript!</span>';
+    </script>
+</body>
+</html>
+```
+
+Result:
+
+```html
+<h1 id="title"><span>Hello, JavaScript!</span></h1>
 ```
 
 #### Changing Style
@@ -134,11 +201,11 @@ You can manipulate elements by changing their content, style, or attributes.
 <!DOCTYPE html>
 <html>
 <body>
-    <h1 id="title">Hello, World!</h1>
-    <script>
-        const title = document.getElementById('title');
-        title.style.color = 'red';
-    </script>
+    <h1 id="title">Hello, World!</h1>
+    <script>
+        const title = document.getElementById('title');
+        title.style.color = 'red';
+    </script>
 </body>
 </html>
 ```
@@ -149,14 +216,19 @@ You can manipulate elements by changing their content, style, or attributes.
 <!DOCTYPE html>
 <html>
 <body>
-    <a id="link" href="https://example.com">Visit Example</a>
-    <script>
-        const link = document.getElementById('link');
-        link.href = 'https://newsite.com';
-        link.textContent = 'Visit New Site';
-    </script>
+    <a id="link" href="https://example.com">Visit Example</a>
+    <script>
+        const link = document.getElementById('link');
+        link.href = 'https://newsite.com';
+        link.textContent = 'Visit New Site';
+    </script>
 </body>
 </html>
+```
+
+Result:
+```html
+<a id="link" href="https://newsite.com">Visit New Site</a>
 ```
 
 ### Adding and Removing Elements
@@ -169,13 +241,13 @@ You can also add or remove elements from the DOM.
 <!DOCTYPE html>
 <html>
 <body>
-    <div id="container"></div>
-    <script>
-        const container = document.getElementById('container');
-        const newElement = document.createElement('p');
-        newElement.textContent = 'New paragraph';
-        container.appendChild(newElement);
-    </script>
+    <div id="container"></div>
+    <script>
+        const container = document.getElementById('container');
+        const newElement = document.createElement('p');
+        newElement.textContent = 'New paragraph';
+        container.appendChild(newElement);
+    </script>
 </body>
 </html>
 ```
@@ -186,11 +258,11 @@ You can also add or remove elements from the DOM.
 <!DOCTYPE html>
 <html>
 <body>
-    <p id="text">This is a paragraph.</p>
-    <script>
-        const text = document.getElementById('text');
-        text.remove();
-    </script>
+    <p id="text">This is a paragraph.</p>
+    <script>
+        const text = document.getElementById('text');
+        text.remove();
+    </script>
 </body>
 </html>
 ```
@@ -198,14 +270,19 @@ You can also add or remove elements from the DOM.
 ### Why the DOM Matters
 
 - The DOM allows you to create dynamic and interactive web pages.
+
 - It enables real-time updates and changes to the content without reloading the page.
+
 - It is essential for building modern web applications.
 
 ## Learn More
 
 Watch these videos for a better understanding of the DOM:
+
 - [Introduction to the DOM](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+
 - [Manipulating the DOM with JavaScript](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+
 - Read more about the DOM on [W3Schools](https://www.w3schools.com/js/js_htmldom.asp).
 
 ### You're on your way to mastering the DOM in JavaScript! 🚀 Practice selecting and manipulating elements to enhance your web development skills! 💻
