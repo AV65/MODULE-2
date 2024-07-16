@@ -1,30 +1,211 @@
-# Lesson 1 - HTML Basics IV
+# Lesson 7 - Understanding the JavaScript DOM 🌐
 
 ## Learning Objectives
 
-- Learn the basics of HTML
+- Understand what the Document Object Model (DOM) is.
+- Learn how to select and manipulate HTML elements using the DOM.
+- Recognize the importance of the DOM in web development.
+
+## Introduction to the DOM 🧠
+
+The Document Object Model (DOM) is a programming interface for web documents. It represents the structure of a document as a tree of objects. JavaScript can interact with the DOM to create dynamic web pages.
+
+### What is the DOM?
+
+The DOM is an object-oriented representation of the web page, which can be modified with a scripting language like JavaScript. It allows you to access and change the content, structure, and style of a document.
+
+- Watch [Introduction to the DOM](https://www.youtube.com/watch?v=VIDEO_ID_HERE) to learn more.
 
 
-### Learn More
+### Selecting Elements
 
-Learn the basics of HTML by completeing STEP 26 - STEP 35 of building a Cat Photo App.
+You can use various methods to select elements from the DOM:
 
-- [STEP 26](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-26)
-- [STEP 27](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-27)
-- [STEP 28](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-28)
-- [STEP 29](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-29)
-- [STEP 30](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-30)
-- [STEP 31](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-31)
-- [STEP 32](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-32)
-- [STEP 33](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-33)
-- [STEP 34](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-34)
-- [STEP 35](https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-35)
+#### `getElementById`
 
-### NOTE:
-- After completing a step, you can navigate to the next step on the freecodecamp platform by clicking on the `Submit and go to next challenge`
-- Ensure you have a good understanding of each step. These are the foundations you need to become a proficient developer.
-- You can take notes as you progress through the steps. There is nothing as good as the old "pen on paper"😉.
+Selects a single element by its ID.
 
-### You are becoming a HTML SHEro! 🌟 You can move to the next lesson 😊
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h1 id="title">Hello, World!</h1>
+    <script>
+        const title = document.getElementById('title');
+        console.log(title.textContent); // Output: Hello, World!
+    </script>
+</body>
+</html>
+```
 
+#### `getElementsByClassName`
 
+Selects all elements with a specified class name.
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <p class="text">First paragraph.</p>
+    <p class="text">Second paragraph.</p>
+    <script>
+        const texts = document.getElementsByClassName('text');
+        console.log(texts.length); // Output: 2
+    </script>
+</body>
+</html>
+```
+
+#### `getElementsByTagName`
+
+Selects all elements with a specified tag name.
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <div>First div</div>
+    <div>Second div</div>
+    <script>
+        const divs = document.getElementsByTagName('div');
+        console.log(divs.length); // Output: 2
+    </script>
+</body>
+</html>
+```
+
+#### `querySelector`
+
+Selects the first element that matches a specified CSS selector.
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h1 class="title">Hello, World!</h1>
+    <script>
+        const title = document.querySelector('.title');
+        console.log(title.textContent); // Output: Hello, World!
+    </script>
+</body>
+</html>
+```
+
+#### `querySelectorAll`
+
+Selects all elements that match a specified CSS selector.
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <p class="text">First paragraph.</p>
+    <p class="text">Second paragraph.</p>
+    <script>
+        const texts = document.querySelectorAll('.text');
+        console.log(texts.length); // Output: 2
+    </script>
+</body>
+</html>
+```
+
+### Manipulating Elements
+
+You can manipulate elements by changing their content, style, or attributes.
+
+#### Changing Content
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h1 id="title">Hello, World!</h1>
+    <script>
+        const title = document.getElementById('title');
+        title.textContent = 'Hello, JavaScript!';
+    </script>
+</body>
+</html>
+```
+
+#### Changing Style
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h1 id="title">Hello, World!</h1>
+    <script>
+        const title = document.getElementById('title');
+        title.style.color = 'red';
+    </script>
+</body>
+</html>
+```
+
+#### Changing Attributes
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <a id="link" href="https://example.com">Visit Example</a>
+    <script>
+        const link = document.getElementById('link');
+        link.href = 'https://newsite.com';
+        link.textContent = 'Visit New Site';
+    </script>
+</body>
+</html>
+```
+
+### Adding and Removing Elements
+
+You can also add or remove elements from the DOM.
+
+#### Adding Elements
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <div id="container"></div>
+    <script>
+        const container = document.getElementById('container');
+        const newElement = document.createElement('p');
+        newElement.textContent = 'New paragraph';
+        container.appendChild(newElement);
+    </script>
+</body>
+</html>
+```
+
+#### Removing Elements
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <p id="text">This is a paragraph.</p>
+    <script>
+        const text = document.getElementById('text');
+        text.remove();
+    </script>
+</body>
+</html>
+```
+
+### Why the DOM Matters
+
+- The DOM allows you to create dynamic and interactive web pages.
+- It enables real-time updates and changes to the content without reloading the page.
+- It is essential for building modern web applications.
+
+## Learn More
+
+Watch these videos for a better understanding of the DOM:
+- [Introduction to the DOM](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+- [Manipulating the DOM with JavaScript](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+- Read more about the DOM on [W3Schools](https://www.w3schools.com/js/js_htmldom.asp).
+
+### You're on your way to mastering the DOM in JavaScript! 🚀 Practice selecting and manipulating elements to enhance your web development skills! 💻
