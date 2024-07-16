@@ -252,6 +252,13 @@ You can also add or remove elements from the DOM.
 </html>
 ```
 
+Result:
+```html
+<div id="container">
+    <p>New paragraph</p>
+</div>
+```
+
 #### Removing Elements
 
 ```html
@@ -265,6 +272,13 @@ You can also add or remove elements from the DOM.
     </script>
 </body>
 </html>
+```
+
+Result:
+```html
+<body>
+    <!-- The paragraph element has been removed from the DOM -->
+</body>
 ```
 
 ### Why the DOM Matters
