@@ -96,7 +96,14 @@ console.log(sum); // Output: 10
 
 ## Learn More
 
-Watch [Map, Filter & Reduce EXPLAINED in JavaScript](https://www.youtube.com/watch?v=8MoElay6dWU) for a better understanding of `map`, `filter`, and `reduce` methods:
+Watch [Map, Filter & Reduce EXPLAINED in JavaScript](https://www.youtube.com/watch?v=8MoElay6dWU) for a better understanding of `map`, `filter`, and `reduce` methods
+
+Also watch these videos on:
+- [Filter]()
+- [Map]()
+- [Reduce]()
+- [Sort]()
+- [Chaining Methods]()
 
 
 ### You're on your way to mastering array manipulation in JavaScript! 🚀 Practice using `map`, `filter`, and `reduce` to enhance your coding skills! 💻

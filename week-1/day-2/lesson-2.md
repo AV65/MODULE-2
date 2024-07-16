@@ -40,7 +40,6 @@ You can handle events directly in HTML using inline event handlers.
 
 When the button is clicked, the `sayHello` function is called, displaying an alert.
 
-- Watch [Inline Event Handlers](https://www.youtube.com/watch?v=VIDEO_ID_HERE) to learn more.
 
 ### `addEventListener`
 
@@ -62,8 +61,6 @@ Using `addEventListener` is the preferred method for handling events, as it sepa
 ```
 
 In this example, `addEventListener` is used to attach a click event listener to the button.
-
-- Watch [Using addEventListener](https://www.youtube.com/watch?v=VIDEO_ID_HERE) to learn more.
 
 ### The `event` (e) Object
 
@@ -207,10 +204,8 @@ In this example, the `event` object is used to log the event type and target ele
 
 Watch these videos for a better understanding of events in JavaScript:
 
-- [JavaScript Events Explained](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+- [Events Basics (click events)](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
 
-- [Using addEventListener](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-
-- Read more about JavaScript events on [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Events).
+- [More Events](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
 
 ### You're on your way to mastering events in JavaScript! 🚀 Practice handling different events to enhance your web development skills! 💻
