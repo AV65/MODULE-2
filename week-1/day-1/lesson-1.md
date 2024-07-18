@@ -67,7 +67,7 @@ This approach allows for easy management of JavaScript functionality within a si
 
 ### External JavaScript
 
-External JavaScript is written in a separate `.js` file and linked to the HTML document using the `<script>` tag with the `src` attribute. This method is preferred for larger scripts and reusability. You are expected to use this method for your projects.
+External JavaScript is written in a separate `.js` file and linked to the HTML document using the `<script>` tag with the `src` attribute. This method is preferred for larger scripts and reusability. **You are expected to use this method for your projects.**
 
 **script.js:**
 
