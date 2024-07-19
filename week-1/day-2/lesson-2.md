@@ -204,8 +204,8 @@ In this example, the `event` object is used to log the event type and target ele
 
 Watch these videos for a better understanding of events in JavaScript:
 
-- [Events Basics (click events)](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+- [Events Basics (click events)](https://drive.google.com/file/d/1-PeUldCGH3BbFyx9xrdLGW3Ftg4r1R0s/view?usp=drive_link)
 
-- [More Events](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+- [More Events](https://drive.google.com/file/d/10iCDEX-6Z8V4VC40unaERYj830Ho1Tk8/view?usp=drive_link)
 
 ### You're on your way to mastering events in JavaScript! 🚀 Practice handling different events to enhance your web development skills! 💻

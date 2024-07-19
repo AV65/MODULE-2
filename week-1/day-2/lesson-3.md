@@ -1,4 +1,4 @@
-# Lesson 3 - Dynamically Rendering Content in JavaScript 🎨
+# Lesson 3 - Dynamically Rendering Content using JavaScript 
 
 ## Learning Objectives
 
@@ -8,7 +8,7 @@
 
 - Recognize the importance of dynamic content for creating interactive web applications.
 
-## Introduction to Dynamic Content 🧠
+## Introduction to Dynamic Content 
 
 Dynamic content refers to content that changes based on user interactions or other events. Unlike static content, which remains the same, dynamic content can be updated, removed, or created without requiring a page reload. This makes web applications more interactive and responsive.
 
@@ -71,6 +71,35 @@ renderProducts(products);
 
 - This approach avoids repeating the code for creating each product's HTML structure.
 
+#### Resulting HTML:
+
+After the JavaScript executes, the HTML will be:
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Product List</h2>
+    <div id="productContainer">
+        <div>
+            <h3>Product 1</h3>
+            <p>Price: $10</p>
+        </div>
+        <div>
+            <h3>Product 2</h3>
+            <p>Price: $20</p>
+        </div>
+        <div>
+            <h3>Product 3</h3>
+            <p>Price: $30</p>
+        </div>
+    </div>
+    <script src="renderProducts.js"></script>
+</body>
+</html>
+```
+
+
 ### Using a Template Literal
 
 Using template literals makes it easier to create and manage complex HTML structures.
@@ -122,6 +151,35 @@ renderEmployees(employees);
 - The `renderEmployees` function creates HTML elements for each employee using template literals and appends them to the container.
 
 - This method is concise and avoids redundancy.
+
+
+#### Resulting HTML:
+
+After the JavaScript executes, the HTML will be:
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Employee List</h2>
+    <div id="employeeContainer">
+        <div>
+            <h3>Alice</h3>
+            <p>Position: Developer</p>
+        </div>
+        <div>
+            <h3>Bob</h3>
+            <p>Position: Designer</p>
+        </div>
+        <div>
+            <h3>Charlie</h3>
+            <p>Position: Manager</p>
+        </div>
+    </div>
+    <script src="renderEmployees.js"></script>
+</body>
+</html>
+```
 
 ### Using a Function to Generate HTML
 
@@ -178,6 +236,34 @@ renderTasks(tasks);
 - The `renderTasks` function uses `generateTaskHTML` to create and append HTML elements for each task to the container.
 
 - This approach improves code readability and reusability.
+
+#### Resulting HTML:
+
+After the JavaScript executes, the HTML will be:
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Task List</h2>
+    <div id="taskContainer">
+        <div>
+            <h3>Task 1</h3>
+            <p>Do the laundry</p>
+        </div>
+        <div>
+            <h3>Task 2</h3>
+            <p>Clean the house</p>
+        </div>
+        <div>
+            <h3>Task 3</h3>
+            <p>Buy groceries</p>
+        </div>
+    </div>
+    <script src="renderTasks.js"></script>
+</body>
+</html>
+```
 
 ### Why Dynamic Content Matters
 
