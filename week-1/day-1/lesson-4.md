@@ -81,8 +81,8 @@ greet(); // Output: Hello, World!
 ## Learn More
 
 Watch these videos for a better understanding of Arrow Functions:
-- [Arrow Functions Explained](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-- [Using Arrow Functions in JavaScript](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-- Read more about arrow functions on [W3Schools](https://www.w3schools.com/js/js_arrow_function.asp).
+- [Arrow Functions Explained](https://drive.google.com/file/d/1ncBU6Jh1EEvCv4wQtr9ykpXOcUVbeuTe/view?usp=drive_link)
+
+Read more about arrow functions on [W3Schools](https://www.w3schools.com/js/js_arrow_function.asp).
 
 ### You're on your way to mastering arrow functions in JavaScript! 🚀 Practice creating and using arrow functions to enhance your coding skills! 💻
