@@ -1,4 +1,4 @@
-# Lesson 6 - Mastering `map`, `filter`, and `reduce` Methods in JavaScript 🌐
+# Lesson 5 - Mastering `map`, `filter`, and `reduce` Methods in JavaScript 🌐
 
 ## Learning Objectives
 
@@ -99,11 +99,12 @@ console.log(sum); // Output: 10
 Watch [Map, Filter & Reduce EXPLAINED in JavaScript](https://www.youtube.com/watch?v=8MoElay6dWU) for a better understanding of `map`, `filter`, and `reduce` methods
 
 Also watch these videos on:
-- [Filter]()
-- [Map]()
-- [Reduce]()
-- [Sort]()
-- [Chaining Methods]()
+- [Filter](https://drive.google.com/file/d/1Q6zfM6ll_VX-CuwRUJfsgTDqYxO7f4Wl/view?usp=drive_link)
+- [Map](https://drive.google.com/file/d/1GOgnIdfq5jzrev7zcLwnzWaMMjnfMnEE/view?usp=drive_link)
+- [Reduce](https://drive.google.com/file/d/1L1zS-0vMgEzjD56bIXn5ERiNWmUwh8kj/view?usp=drive_link)
+- [Find](https://drive.google.com/file/d/1dGCYDxrNEkSvbWR8lxhklv6nH730U7q3/view?usp=drive_link)
+- [Sort](https://drive.google.com/file/d/1jpin-6T0gOYuUe-7Fym6HHe6SIqLHRvn/view?usp=drive_link)
+- [Chaining Methods](https://drive.google.com/file/d/12_HoRQEjUQscA0Wfq6dCM4Z0ojarGdeg/view?usp=drive_link)
 
 
 ### You're on your way to mastering array manipulation in JavaScript! 🚀 Practice using `map`, `filter`, and `reduce` to enhance your coding skills! 💻

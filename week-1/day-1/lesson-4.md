@@ -1,4 +1,4 @@
-# Lesson 5 - Understanding Arrow Functions in JavaScript 🚀
+# Lesson 4 - Understanding Arrow Functions in JavaScript 🚀
 
 ## Learning Objectives
 

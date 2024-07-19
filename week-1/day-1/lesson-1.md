@@ -1,4 +1,4 @@
-# Lesson 2 - Linking JavaScript Files to HTML 🖥️
+# Lesson 1 - Linking JavaScript Files to HTML 🖥️
 
 ## Learning Objectives
 

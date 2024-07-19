@@ -1,4 +1,4 @@
-# Lesson 4 - Understanding Functions in JavaScript 🎯
+# Lesson 3 - Understanding Functions in JavaScript 🎯
 
 ## Learning Objectives
 

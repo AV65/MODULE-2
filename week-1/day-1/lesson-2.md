@@ -1,4 +1,4 @@
-# Lesson 3 - Using Console in Chrome Developer Tools 🛠️
+# Lesson 2 - Using Console in Chrome Developer Tools 🛠️
 
 ## Learning Objectives
 
