@@ -70,8 +70,8 @@ Functions allow for code reuse, modularity, and abstraction. They encapsulate lo
 ## Learn More
 
 Watch these videos for a better understanding of Functions
-- [What are functions?](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-- [Function declaration and expression](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-- [Function arguments and parameters](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+- [What are functions?](https://drive.google.com/file/d/1UXMj23Ep7hJsOJeeEm4_YwOEfNsFykAg/view?usp=drive_link)
+- [Function declaration and expression](https://drive.google.com/file/d/10lcvnvYvFz2ihE9ApgIl3dnH21BMr9Pi/view?usp=drive_link)
+- [Function arguments and parameters](https://drive.google.com/file/d/1kTrm_i2Thsxd3lIj_ABQsKXObO0PYMtz/view?usp=drive_link)
 
 ### You're on your way to mastering functions in JavaScript! 🚀 Practice creating and using functions to enhance your coding skills! 💻
