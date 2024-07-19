@@ -1,4 +1,4 @@
-# Lesson 7 - Understanding the JavaScript DOM 🌐
+# Lesson 7 - Understanding the JavaScript Document Object Model (DOM) 
 
 ## Learning Objectives
 
@@ -296,6 +296,8 @@ Watch these videos for a better understanding of the DOM:
 - [Introduction to the DOM](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
 
 - [Manipulating the DOM with JavaScript](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+
+- [Parent, Sibling and Child Nodes](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
 
 - Read more about the DOM on [W3Schools](https://www.w3schools.com/js/js_htmldom.asp).
 

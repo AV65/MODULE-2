@@ -28,4 +28,4 @@ console.log('Hello, Console!');
 
 ## Learn More
 
-Watch this [The Browser Console](https://www.youtube.com/watch?v=hdI2bqOjy3c) tutorial to see it in action!.
+Watch this [The Browser Console](https://drive.google.com/file/d/1rCt6rt57LEzRmqMuKwb-3rb0Zjp8gLSu/view?usp=drive_link) tutorial to see it in action!.

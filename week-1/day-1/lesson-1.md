@@ -181,6 +181,6 @@ You can link multiple JavaScript files to a single HTML document. The order of l
 ```
 ## Learn More
 
-Watch this [Adding JavaScript to a Web Page](https://www.youtube.com/watch?v=hdI2bqOjy3c) tutorial to see it in action!.
+Watch this [Adding JavaScript to a Web Page](https://drive.google.com/file/d/1ZKngQbCxoVpylCZguYfcKJSvaCjDLcB3/view?usp=drive_link) tutorial to see it in action!.
 
 ### You're on your way to mastering JavaScript file linking! 🚀 Keep coding and experimenting! 💻
