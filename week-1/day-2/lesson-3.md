@@ -275,10 +275,8 @@ After the JavaScript executes, the HTML will be:
 
 ## Learn More
 
-Watch these videos for a better understanding of dynamically rendering content in JavaScript:
+- To understand the typical work flow of how to render content dynamically, watch this [Video](https://www.youtube.com/watch?v=j6mKJjguA-8) by TheAebey
 
-- [Dynamically Changing HTML Content](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-
-- [3 EASY Ways To Generate HTML with JavaScript](https://www.youtube.com/watch?v=bhHa6AL4aBo)
+- You can also watch the [3 EASY Ways To Generate HTML with JavaScript](https://www.youtube.com/watch?v=bhHa6AL4aBo) by decode to learn more
 
 ### You're on your way to mastering dynamic content rendering in JavaScript! 🚀 Practice these techniques to enhance your web development skills! 💻
