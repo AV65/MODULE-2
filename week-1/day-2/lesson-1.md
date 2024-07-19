@@ -1,4 +1,4 @@
-# Lesson 7 - Understanding the JavaScript Document Object Model (DOM) 
+# Lesson 1 - Understanding the JavaScript Document Object Model (DOM) 
 
 ## Learning Objectives
 
@@ -14,7 +14,7 @@ The Document Object Model (DOM) is a programming interface for web documents. It
 
 The DOM is an object-oriented representation of the web page, which can be modified with a scripting language like JavaScript. It allows you to access and change the content, structure, and style of a document.
 
-- Watch [Introduction to the DOM](https://www.youtube.com/watch?v=VIDEO_ID_HERE) to learn more.
+- Watch [Interacting with the browser](https://drive.google.com/file/d/1kqdyIujkPzChlZbdBxR2BUEhnkNmQ-PI/view?usp=drive_link) and [Introduction to the DOM](https://drive.google.com/file/d/1e9KWIFFcPoDA6C1COvsx-DdyVvg-Rr9o/view?usp=drive_link) to learn more.
 
 
 ## Selecting Elements
@@ -38,7 +38,16 @@ Selects a single element by its ID.
 </html>
 ```
 
-- Watch [Introduction to the DOM](https://www.youtube.com/watch?v=VIDEO_ID_HERE) to learn more.
+**Explanation:**
+
+-   The HTML contains an `h1` element with the ID `title` and the text "Hello, World!".
+
+-   The JavaScript uses `document.getElementById('title')` to select this element and assigns it to the variable `title`.
+
+-   `console.log(title)` logs the entire `h1` element to the console.
+
+
+Watch [Get Element By ID](https://www.youtube.com/watch?v=t90K6HExEJo&list=PL4cUxeGkcC9gfoKa5la9dsdCNpuey2s-V&index=2) to learn more.
 
 
 ### `getElementsByClassName`
@@ -59,6 +68,12 @@ Selects all elements with a specified class name.
 </html>
 ```
 
+**Explanation:**
+
+-   The HTML contains two `p` elements, each with the class `text`.
+-   The JavaScript uses `document.getElementsByClassName('text')` to select these elements and assigns the collection to the variable `texts`.
+-   `console.log(texts.length)` logs the number of elements with the class `text`, which is 2.
+
 ### `getElementsByTagName`
 
 Selects all elements with a specified tag name.
@@ -76,6 +91,12 @@ Selects all elements with a specified tag name.
 </body>
 </html>
 ```
+
+**Explanation:**
+
+-   The HTML contains two `div` elements.
+-   The JavaScript uses `document.getElementsByTagName('div')` to select these elements and assigns the collection to the variable `divs`.
+-   `console.log(divs.length)` logs the number of `div` elements, which is 2.
 
 ### `querySelector`
 
@@ -96,6 +117,12 @@ Selects the first element that matches a specified CSS selector. This method is 
 </html>
 ```
 
+**Explanation:**
+
+-   The HTML contains an `h1` element with the ID `title` and the text "Hello, World!".
+-   The JavaScript uses `document.querySelector('#title')` to select this element and assigns it to the variable `title`.
+-   `console.log(title)` logs the entire `h1` element to the console.
+
 #### By Class Name:
 
 ```html
@@ -111,6 +138,12 @@ Selects the first element that matches a specified CSS selector. This method is 
 </html>
 ```
 
+**Explanation:**
+
+-   The HTML contains an `h1` element with the class `title` and the text "Hello, World!".
+-   The JavaScript uses `document.querySelector('.title')` to select this element and assigns it to the variable `title`.
+-   `console.log(title)` logs the entire `h1` element to the console.
+
 #### By Tag Name:
 
 ```html
@@ -125,6 +158,12 @@ Selects the first element that matches a specified CSS selector. This method is 
 </body>
 </html>
 ```
+
+**Explanation:**
+
+-   The HTML contains an `h1` element with the text "Hello, World!".
+-   The JavaScript uses `document.querySelector('h1')` to select this element and assigns it to the variable `title`.
+-   `console.log(title.textContent)` logs the text content of the `h1` element, which is "Hello, World!".
 
 ### `querySelectorAll`
 
@@ -144,7 +183,120 @@ Selects all elements that match a specified CSS selector.
 </html>
 ```
 
-- Watch [The Query Selector](https://www.youtube.com/watch?v=VIDEO_ID_HERE) to learn more.
+**Explanation:**
+
+-   The HTML contains two `p` elements, each with the class `text`.
+
+-   The JavaScript uses `document.querySelectorAll('.text')` to select these elements and assigns the collection to the variable `texts`.
+
+-   `console.log(texts.length)` logs the number of elements with the class `text`, which is 2.
+
+
+Watch [The Query Selector](https://drive.google.com/file/d/1YSP9SQSw9nz_Kg0adA0ypppsYSN9w6oy/view?usp=drive_link) to learn more.
+
+
+### Adding and Removing Classes
+
+You can dynamically add and remove classes from elements to change their appearance or behavior using the `classList` property.
+
+#### Adding a Class
+
+To add a class to an element, you can use the `classList.add` method. This is useful for applying styles or other class-based behaviors.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <p id="text">This is a paragraph.</p>
+    <button onclick="addHighlight()">Add Highlight</button>
+    <script>
+        function addHighlight() {
+            const text = document.getElementById('text');
+            text.classList.add('highlight');
+        }
+    </script>
+</body>
+</html>
+```
+
+**Explanation:**
+
+-   The HTML contains a `p` element with the ID `text` and the text "This is a paragraph.", and a button that triggers the `addHighlight` function when clicked.
+-   The CSS defines a `highlight` class that sets the background color to yellow.
+-   The JavaScript defines the `addHighlight` function, which selects the `p` element by its ID and adds the `highlight` class to it using `text.classList.add('highlight')`. When the button is clicked, the paragraph's background color changes to yellow.
+
+#### Removing a Class
+
+To remove a class from an element, you can use the `classList.remove` method. This is useful for removing styles or other class-based behaviors.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <p id="text" class="highlight">This is a paragraph.</p>
+    <button onclick="removeHighlight()">Remove Highlight</button>
+    <script>
+        function removeHighlight() {
+            const text = document.getElementById('text');
+            text.classList.remove('highlight');
+        }
+    </script>
+</body>
+</html>
+```
+
+**Explanation:**
+
+-   The HTML contains a `p` element with the ID `text` and the class `highlight` (which makes its background yellow), and a button that triggers the `removeHighlight` function when clicked.
+-   The CSS defines a `highlight` class that sets the background color to yellow.
+-   The JavaScript defines the `removeHighlight` function, which selects the `p` element by its ID and removes the `highlight` class from it using `text.classList.remove('highlight')`. When the button is clicked, the paragraph's background color is removed.
+
+#### Toggling a Class
+
+To toggle a class on an element, you can use the `classList.toggle` method. This adds the class if it is not present and removes it if it is. This is useful for creating toggle effects.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <p id="text">This is a paragraph.</p>
+    <button onclick="toggleHighlight()">Toggle Highlight</button>
+    <script>
+        function toggleHighlight() {
+            const text = document.getElementById('text');
+            text.classList.toggle('highlight');
+        }
+    </script>
+</body>
+</html>
+```
+
+**Explanation:**
+
+-   The HTML contains a `p` element with the ID `text` and the text "This is a paragraph.", and a button that triggers the `toggleHighlight` function when clicked.
+-   The CSS defines a `highlight` class that sets the background color to yellow.
+-   The JavaScript defines the `toggleHighlight` function, which selects the `p` element by its ID and toggles the `highlight` class on it using `text.classList.toggle('highlight')`. When the button is clicked, the paragraph's background color is toggled on or off.
 
 
 ### Manipulating Elements
@@ -168,6 +320,11 @@ Using `textContent`:
 </html>
 ```
 
+**Explanation:**
+
+-   The HTML contains an `h1` element with the ID `title` and the text "Hello, World!".
+-   The JavaScript selects this element and changes its text content to "Hello, JavaScript!" using `title.textContent = 'Hello, JavaScript!'`.
+
 Result:
 
 ```html
@@ -189,11 +346,18 @@ Using `innerHTML`:
 </html>
 ```
 
+**Explanation:**
+
+-   The HTML contains an `h1` element with the ID `title` and the text "Hello, World!".
+-   The JavaScript selects this element and changes its inner HTML to include a `span` element with the text "Hello, JavaScript!" using `title.innerHTML = '<span>Hello, JavaScript!</span>'`.
+
 Result:
 
 ```html
 <h1 id="title"><span>Hello, JavaScript!</span></h1>
 ```
+
+- Watch [Changing Text and HTML Content](https://www.youtube.com/watch?v=hDN5IGUv3Yw&list=PL4cUxeGkcC9gfoKa5la9dsdCNpuey2s-V&index=5) to learn more.
 
 #### Changing Style
 
@@ -210,6 +374,11 @@ Result:
 </html>
 ```
 
+**Explanation:**
+
+-   The HTML contains an `h1` element with the ID `title` and the text "Hello, World!".
+-   The JavaScript selects this element and changes its color to red using `title.style.color = 'red'`.
+
 #### Changing Attributes
 
 ```html
@@ -225,6 +394,11 @@ Result:
 </body>
 </html>
 ```
+
+**Explanation:**
+
+-   The HTML contains an `a` element (link) with the ID `link`, an href attribute set to "<https://example.com>", and the text "Visit Example".
+-   The JavaScript selects this element and changes its href attribute to "<https://newsite.com>" and its text content to "Visit New Site" using `link.href = 'https://newsite.com';` and `link.textContent = 'Visit New Site';`.
 
 Result:
 ```html
@@ -252,6 +426,11 @@ You can also add or remove elements from the DOM.
 </html>
 ```
 
+**Explanation:**
+
+-   The HTML contains a `div` element with the ID `container`.
+-   The JavaScript selects this element and creates a new `p` element using `document.createElement('p')`, sets its text content to "New paragraph" using `newElement.textContent = 'New paragraph';`, and appends it to the `div` element using `container.appendChild(newElement);`.
+
 Result:
 ```html
 <div id="container">
@@ -274,6 +453,11 @@ Result:
 </html>
 ```
 
+**Explanation:**
+
+-   The HTML contains a `p` element with the ID `text` and the text "This is a paragraph.".
+-   The JavaScript selects this element and removes it from the DOM using `text.remove();`.
+
 Result:
 ```html
 <body>
@@ -293,11 +477,7 @@ Result:
 
 Watch these videos for a better understanding of the DOM:
 
-- [Introduction to the DOM](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-
-- [Manipulating the DOM with JavaScript](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
-
-- [Parent, Sibling and Child Nodes](https://www.youtube.com/watch?v=VIDEO_ID_HERE)
+- [Parent, Sibling and Child Nodes](https://drive.google.com/file/d/1x4gRFP9Cwdf7qdLV6-eleqBobpo-4cGm/view?usp=drive_link)
 
 - Read more about the DOM on [W3Schools](https://www.w3schools.com/js/js_htmldom.asp).
 

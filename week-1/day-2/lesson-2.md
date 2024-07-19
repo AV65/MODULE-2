@@ -1,4 +1,4 @@
-# Lesson 8 - Understanding Events in JavaScript 🎉
+# Lesson 2 - Understanding Events in JavaScript 🎉
 
 ## Learning Objectives
 

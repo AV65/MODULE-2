@@ -1,4 +1,4 @@
-# Lesson 9 - Dynamically Rendering Content in JavaScript 🎨
+# Lesson 3 - Dynamically Rendering Content in JavaScript 🎨
 
 ## Learning Objectives
 
