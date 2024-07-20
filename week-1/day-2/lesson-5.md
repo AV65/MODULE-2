@@ -2,7 +2,7 @@
 
 ## Sneak peek: Find a Hotel Website
 
-<div style="text-align:center; display:flex; align-items:center; justify-content:center;">
+<div style="text-align:center;">
     <img src="/assets/hotel_website.png" alt="Find a Hotel Website" style="width:50%;">
 </div>
 
@@ -46,14 +46,34 @@ We have provided a Figma design template for your Hotel website. Please follow t
 1. **Exclude the search bar section containing "Where" and "When" from your design**
 
 <div style="text-align:center;">
-    <img src="/assets/header_search_bar.png" alt="header_search_bar" style="width:30%;">
+    <img src="/assets/header_search_bar.png" alt="header_search_bar" style="width:40%;">
 </div>
 
 2. **Exclude the Subscribe to Newletter section from the footer**
-3. **There should be only 3 reviews. Exclude the view more and the carousels from the main template design (Desktop view).**
+
+<div style="text-align:center;">
+    <img src="/assets/newsletter.png" alt="header_search_bar" style="width:40%;">
+</div>
+
+3. **There should be only 3 reviews. Exclude the "View More" and the carousels from the main template design (Desktop view).**
+
+<div style="text-align:center;">
+    <img src="/assets/reviews.png" alt="header_search_bar" style="width:40%;">
+</div>
 
 ### More Design Specifications:
 1. **Users should be able to press the hamburger menu to display the main_mobile_menu. This functionality should be for mobile view (main_mobile) ONLY**
-2. **Only one REVIEW should be visible as at the time of loading the page. The remaining two reviews should be made visible when a user presses the MORE REVIEWS button**
 
-### You're on your way to creating a stunning travel website! 🚀 Keep coding and exploring! 💻
+<div style="text-align:center;">
+    <img src="/assets/mobile_menu.png" alt="header_search_bar" style="width:40%;">
+</div>
+
+2. **Only one REVIEW should be visible as at the time of loading the page.**
+
+<div style="text-align:center;">
+    <img src="/assets/mobile_review.png" alt="header_search_bar" style="width:40%;">
+</div>
+
+**The remaining two reviews should be made visible when a user presses the MORE REVIEWS button. The button should toggle between VIEW MORE and VIEW LESS appropriately**
+
+### You're on your way to creating a stunning Hotel website! 🚀 Keep coding and exploring! 💻
