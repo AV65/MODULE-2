@@ -52,7 +52,7 @@ We have provided a Figma design template for your Hotel website. Please follow t
 2. **Exclude the Subscribe to Newletter section from the footer**
 
 <div style="text-align:center;">
-    <img src="/assets/newsletter.png" alt="header_search_bar" style="width:40%;">
+    <img src="/assets/newsletter.png" alt="header_search_bar" style="width:30%;">
 </div>
 
 3. **There should be only 3 reviews. Exclude the "View More" and the carousels from the main template design (Desktop view).**
@@ -65,13 +65,13 @@ We have provided a Figma design template for your Hotel website. Please follow t
 1. **Users should be able to press the hamburger menu to display the main_mobile_menu. This functionality should be for mobile view (main_mobile) ONLY**
 
 <div style="text-align:center;">
-    <img src="/assets/mobile_menu.png" alt="header_search_bar" style="width:40%;">
+    <img src="/assets/mobile_menu.png" alt="header_search_bar" style="width:20%;">
 </div>
 
 2. **Only one REVIEW should be visible as at the time of loading the page.**
 
 <div style="text-align:center;">
-    <img src="/assets/mobile_review.png" alt="header_search_bar" style="width:40%;">
+    <img src="/assets/mobile_review.png" alt="header_search_bar" style="width:20%;">
 </div>
 
 **The remaining two reviews should be made visible when a user presses the MORE REVIEWS button. The button should toggle between VIEW MORE and VIEW LESS appropriately**
