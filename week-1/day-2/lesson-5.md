@@ -44,6 +44,11 @@ We have provided a Figma design template for your Hotel website. Please follow t
 
 ### Exclude the following:
 1. **Exclude the search bar section containing "Where" and "When" from your design**
+
+<div style="text-align:center;">
+    <img src="/assets/header_search_bar.png" alt="header_search_bar" style="width:30%;">
+</div>
+
 2. **Exclude the Subscribe to Newletter section from the footer**
 3. **There should be only 3 reviews. Exclude the view more and the carousels from the main template design (Desktop view).**
 
