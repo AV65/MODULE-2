@@ -1,9 +1,9 @@
-# Project: Build a Hotel Website 🏨 (Mobile & Desktop View)
+# Project: Find a Hotel Website 🏨 (Mobile & Desktop View)
 
-## Sneak peek: your travel website
+## Sneak peek: Find a Hotel Website
 
 <div style="text-align:center;">
-    <img src="https://s3-alpha.figma.com/hub/file/2817034854/eb68fa34-8cc2-4856-9527-03fe7b2218fb-cover.png" alt="Travel Website Design" style="width:50%;">
+    <img src="https://s3-alpha.figma.com/hub/file/2817034854/eb68fa34-8cc2-4856-9527-03fe7b2218fb-cover.png" alt="Find a Hotel Website" style="width:50%;">
 </div>
 
 ## Learning Objectives
