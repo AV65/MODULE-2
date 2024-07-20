@@ -3,7 +3,7 @@
 ## Sneak peek: Find a Hotel Website
 
 <div style="text-align:center;">
-    <img src="https://s3-alpha.figma.com/hub/file/2817034854/eb68fa34-8cc2-4856-9527-03fe7b2218fb-cover.png" alt="Find a Hotel Website" style="width:50%;">
+    <img src="/assets/hotel_website.png" alt="Find a Hotel Website" style="width:50%;">
 </div>
 
 ## Learning Objectives
@@ -26,7 +26,7 @@ By following the Figma design provided, you will create a hotel website that loo
 
 We have provided a Figma design template for your Hotel website. Please follow this design precisely to ensure consistency and accuracy. 
 
-- **[Find Hotel - Mobile & Desktop Version (Responsive)](https://www.figma.com/community/file/1122547479036209961/find-hotel-web-app?searchSessionId=lysiwcqr-4bfl6s7les1)**
+- **[Find a Hotel - Mobile & Desktop Version (Responsive)](https://www.figma.com/community/file/1122547479036209961/find-hotel-web-app?searchSessionId=lysiwcqr-4bfl6s7les1)**
 
 
 ### Project Breakdown:
