@@ -2,7 +2,7 @@
 
 ## Sneak peek: Find a Hotel Website
 
-<div style="text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh;">
+<div style="text-align:center; display:flex; align-items:center; justify-content:center;">
     <img src="/assets/hotel_website.png" alt="Find a Hotel Website" style="width:50%;">
 </div>
 
