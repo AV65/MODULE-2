@@ -41,6 +41,9 @@ We have provided a Figma design template for your Hotel website. Please follow t
 7. **Remember to create feature branches as specified by GitFlow**
 8. **When you are done, create a Pull Request with professional messages and submit the link**
 9. **Await your code review and make changes where applicable**
+10. **When project is approved, merge into dev branch**
+
+*Remember, you have a MAXIMUM of 3 code reviews per project*
 
 ### Exclude the following:
 1. **Exclude the search bar section containing "Where" and "When" from your design**
