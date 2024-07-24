@@ -35,6 +35,7 @@ We have provided a Figma design template for your Hotel website. Please follow t
 2. **Create a development branch and make it the default branch on GitHub**
 3. **Clone the repo to your local repository**
 4. **Open the Figma design**
+
     **NOTE: You are to implement the main, main_mobile and main_mobile_menu**
 5. **Make as many commits as you progress in your implementation.**
 6. **Remember to use HTML semantics as much as possible**
