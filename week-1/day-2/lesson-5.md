@@ -1,4 +1,4 @@
-# Project: Find a Hotel Website 🏨 (Mobile & Desktop View)
+# Project: Hotel Website 🏨 (Mobile & Desktop View)
 
 ## Sneak peek: Find a Hotel Website
 
