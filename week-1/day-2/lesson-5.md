@@ -65,13 +65,15 @@ We have provided a Figma design template for your Hotel website. Please follow t
 </div>
 
 ### More Design Specifications:
-1. **Users should be able to press the hamburger menu to display the main_mobile_menu. This functionality should be for mobile view (main_mobile) ONLY**
+1. All repetitive content of the webpage should be rendered dynamically using JavaScript
+
+2. Users should be able to press the hamburger menu to display the main_mobile_menu. This functionality should be for mobile view (main_mobile) ONLY
 
 <div style="text-align:center;">
     <img src="/assets/mobile_menu.png" alt="header_search_bar" style="width:20%;">
 </div>
 
-2. **Only one REVIEW should be visible as at the time of loading the page.**
+3. Only one REVIEW should be visible as at the time of loading the page.
 
 <div style="text-align:center;">
     <img src="/assets/mobile_review.png" alt="header_search_bar" style="width:20%;">
