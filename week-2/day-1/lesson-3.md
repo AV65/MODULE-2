@@ -128,6 +128,6 @@ By following these steps, you can extract specific pieces of information from th
 ## Learn More
 
 - Check out this [video](https://drive.google.com/file/d/1WbBrUU028ZzfvTyveiRyo_ooXXLR5amM/view?usp=drive_link) about HTTP requests.
-- Explore the [Postman API Platform](https://www.postman.com/) to test and practice using HTTP requests.
+
 
 ### You're on your way to mastering HTTP requests! 🚀 Keep exploring and practicing! 💻
