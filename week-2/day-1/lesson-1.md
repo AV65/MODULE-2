@@ -1,4 +1,4 @@
-# Lesson 1 - Understanding APIs: Connecting the Digital World 🌐
+# Lesson 1 - Understanding APIs: Connecting the Digital World
 
 <div style="text-align:center;">
     <img src="https://blog.postman.com/wp-content/uploads/2021/03/APIs-in-Postman-e1616786230943.png" alt="API Illustration" style="width:30%;">
