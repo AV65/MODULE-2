@@ -1,4 +1,4 @@
-# Lesson 1 - TypeScript
+# Lesson 1 - Introduction to TypeScript
 
 ## Learning Objectives
 

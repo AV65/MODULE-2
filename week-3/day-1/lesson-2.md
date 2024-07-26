@@ -1,73 +1,216 @@
-# Lesson 2 - Visual Studio Code (VS Code)
+# Lesson 8 - Introduction to jQuery
 
-## Learning objectives
+## Learning Objectives
 
-- Learn about VS Code for smoother coding experience
+- Understand what jQuery is and why it is used.
+- Learn the basic syntax and features of jQuery.
+- Explore how to use jQuery to manipulate HTML and handle events.
 
-## About VS Code
+## Introduction
 
-Visual Studio Code (VS Code) is a free, open-source code editor developed by Microsoft. It has rapidly become one of the most popular choices among developers across various programming languages and platforms.
+jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, and animation much simpler with an easy-to-use API that works across a multitude of browsers. Developed by John Resig in 2006, jQuery has become one of the most popular JavaScript libraries.
 
-### Key Features
+## What is jQuery?
 
-1. **Cross-Platform Compatibility**: VS Code is available for Windows, macOS, and Linux, making it accessible to a wide range of developers regardless of their operating system preference.
+jQuery is a JavaScript library designed to simplify HTML DOM tree traversal and manipulation, as well as event handling, CSS animation, and Ajax. It is free, open-source software licensed under the MIT License.
 
-2. **Rich Language Support**: It offers built-in support for a multitude of programming languages, including but not limited to JavaScript, TypeScript, Python, Java, C++, and many more. Additionally, it provides syntax highlighting, code completion, and debugging capabilities tailored to each language.
+### Key Benefits of jQuery
 
-3. **Extensions Ecosystem**: VS Code's extensive library of extensions allows developers to customize their coding experience to suit their needs. These extensions cover a wide range of functionalities, including additional language support, code snippets, themes, linters, and integrations with various development tools and services.
+- **Cross-Browser Compatibility**: jQuery normalizes the differences between browsers, allowing you to write code that works across all major browsers.
+- **Simplified DOM Manipulation**: jQuery makes it easier to select elements and perform operations on them.
+- **Event Handling**: jQuery provides a straightforward way to handle events.
+- **Ajax Support**: jQuery simplifies the process of making asynchronous HTTP requests.
 
-4. **Integrated Terminal**: VS Code includes an integrated terminal, allowing developers to execute shell commands, run scripts, and interact with their projects' command-line interfaces without leaving the editor.
+## Setting Up jQuery
 
-5. **Version Control Integration**: It seamlessly integrates with version control systems such as Git, providing built-in support for common version control operations like committing changes, viewing diffs, and managing branches. This integration streamlines the development workflow and facilitates collaboration among team members.
+To start using jQuery, you can either download it from the jQuery website or include it via a CDN (Content Delivery Network).
 
-6. **Debugger**: VS Code features a powerful debugger that supports debugging for multiple programming languages. Developers can set breakpoints, inspect variables, and step through their code to identify and resolve bugs more efficiently.
+### Including jQuery via CDN
 
-7. **Live Share**: With the Live Share extension, developers can collaborate in real-time with their teammates, allowing for pair programming, code reviews, and troubleshooting sessions directly within the editor.
+Add the following script tag to your HTML file to include jQuery from a CDN:
 
-8. **Customizable UI**: VS Code offers a customizable user interface, enabling developers to tailor their workspace layout, theme, and keyboard shortcuts to their preferences. This flexibility enhances productivity and comfort during long coding sessions.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Example</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Your content goes here -->
+</body>
+</html>
+```
 
+## Basic jQuery Features
 
-## Visual Studio Code (VS Code) Extensions
+### 1. Selecting Elements
 
-Visual Studio Code (VS Code) extensions are additional tools and functionalities that enhance the capabilities of the code editor. These extensions are developed by the VS Code community and cover a wide range of functionalities, including additional language support, code snippets, themes, linters, and integrations with various development tools and services.
+jQuery uses CSS-like selectors to select and manipulate elements.
 
-### Popular Extensions
-- Developedbyed provides some interesting extensions in this [video](https://www.youtube.com/watch?v=A2g4IwtAX_I) 
-- You can also checkout this [video](https://www.youtube.com/watch?v=_aWDQVxZP6A) by James Q Quick
+```html
+<p id="intro">This is an introduction.</p>
+<p class="content">This is some content.</p>
+<p class="content">This is more content.</p>
 
-## Emmet shortcuts
+<script>
+  // Select element by ID
+  $('#intro').css('color', 'blue');
 
-Emmet is a powerful toolkit for web developers that significantly improves the workflow for writing HTML and CSS code. It provides shortcuts and abbreviations for writing code quickly and efficiently, saving developers time and effort.
+  // Select elements by class
+  $('.content').css('color', 'green');
+</script>
+```
 
-### Key Features of Emmet:
+#### Explanation:
 
-1. **HTML Abbreviations**: Emmet allows developers to use abbreviations to generate HTML markup quickly. For example, typing `html:5` and pressing the Tab key will expand to a basic HTML5 template, including `<!DOCTYPE html>` and `<html>`, `<head>`, and `<body>` tags.
+- **Select element by ID**: `$('#intro').css('color', 'blue');`
+  - The `$` function is a shorthand for jQuery.
+  - `'#intro'` is a CSS selector that selects the element with the ID `intro`.
+  - `.css('color', 'blue')` sets the color of the selected element to blue.
 
-2. **CSS Abbreviations**: Emmet also supports abbreviations for writing CSS code. For example, typing `m10` and pressing Tab will expand to `margin: 10px;`, while `p20` will expand to `padding: 20px;`.
+- **Select elements by class**: `$('.content').css('color', 'green');`
+  - `'.content'` is a CSS selector that selects all elements with the class `content`.
+  - `.css('color', 'green')` sets the color of the selected elements to green.
 
-3. **Nested Structures**: Emmet makes it easy to create nested HTML and CSS structures using a simple syntax. For example, typing `ul>li*3` and pressing Tab will expand to a `<ul>` element with three `<li>` elements inside.
+### 2. Manipulating Elements
 
-4. **Math Expressions**: Emmet supports math expressions for generating repetitive code patterns. For example, typing `ul>li{$}*5` and pressing Tab will expand to a `<ul>` element with five `<li>` elements containing sequential numbers.
+You can use jQuery to manipulate the DOM, such as changing the text or HTML content of an element.
 
-5. **Customization**: Emmet allows developers to customize and extend its functionality according to their preferences and requirements. Users can define custom snippets, abbreviations, and preferences to tailor Emmet to their specific needs.
+```html
+<div id="container">
+  <p>Original text.</p>
+</div>
 
-### Using Emmet Shortcuts:
+<script>
+  // Change the text of the first paragraph inside the container
+  $('#container p').text('Updated text.');
+</script>
+```
 
-1. **Expansion**: To expand an abbreviation or shortcut, type the abbreviation and press the Tab key. Emmet will automatically expand the abbreviation into the corresponding HTML or CSS code.
+#### Explanation:
 
-2. **Nested Structures**: Use `>` to indicate parent-child relationships and `+` to indicate sibling elements. For example, `div>ul>li+a` will expand to `<div><ul><li></li><li></li></ul></div><a href=""></a>`.
+- **Change the text**: `$('#container p').text('Updated text.');`
+  - `'#container p'` selects the first `p` element inside the element with the ID `container`.
+  - `.text('Updated text.')` sets the text content of the selected element to 'Updated text.'.
 
-3. **Multiplication**: Use `*` followed by a number to specify repetition. For example, `ul>li*3` will expand to three `<li>` elements inside a `<ul>`.
+### 3. Event Handling
 
-4. **Text Nodes**: Use `{}` to insert text nodes. For example, `p>{Click }+a{here}+{ to continue}` will expand to `<p>Click <a href="">here</a> to continue</p>`.
+jQuery makes it easy to handle events like clicks, mouseovers, and form submissions.
 
-5. **CSS Properties**: Use abbreviations for CSS properties followed by values. For example, `m10` will expand to `margin: 10px;` and `fs16` will expand to `font-size: 16px;`.
+```html
+<button id="myButton">Click me</button>
+<p id="message"></p>
 
-### Learn more about Emmet:
+<script>
+  // Handle the click event
+  $('#myButton').on('click', function() {
+    $('#message').text('Button clicked!');
+  });
+</script>
+```
 
-- Read this interactive [article](https://www.freecodecamp.org/news/how-to-write-faster-html-and-css-using-emmet/) by freecodecamp
-- Watch this [video](https://www.youtube.com/watch?v=45eWEO0gRHI&t=35s) by Coder Coder
+#### Explanation:
 
-### You Rock SHEro! 🌟 You can move to the next lesson 😊
+- **Handle the click event**: `$('#myButton').on('click', function() { ... });`
+  - `'#myButton'` selects the button with the ID `myButton`.
+  - `.on('click', function() { ... });` attaches a click event handler to the button.
+  - `$('#message').text('Button clicked!');` sets the text content of the element with the ID `message` to 'Button clicked!' when the button is clicked.
 
+### 4. Ajax Requests
 
+jQuery simplifies the process of making asynchronous HTTP requests.
+
+```html
+<button id="loadData">Load Data</button>
+<div id="data"></div>
+
+<script>
+  // Load data from an external file using Ajax
+  $('#loadData').on('click', function() {
+    $.ajax({
+      url: 'data.txt',
+      method: 'GET',
+      success: function(response) {
+        $('#data').text(response);
+      },
+      error: function() {
+        $('#data').text('An error occurred.');
+      }
+    });
+  });
+</script>
+```
+
+#### Explanation:
+
+- **Load data from an external file using Ajax**:
+  - `$('#loadData').on('click', function() { ... });`: Attaches a click event handler to the button with the ID `loadData`.
+  - `$.ajax({ ... });`: Makes an Ajax request.
+  - `url: 'data.txt'`: Specifies the URL of the external file to load.
+  - `method: 'GET'`: Specifies the HTTP method to use (GET in this case).
+  - `success: function(response) { ... }`: Defines a callback function that runs if the request is successful. The `response` parameter contains the data returned from the server.
+  - `$('#data').text(response);`: Sets the text content of the element with the ID `data` to the response from the server.
+  - `error: function() { ... }`: Defines a callback function that runs if the request fails.
+  - `$('#data').text('An error occurred.');`: Sets the text content of the element with the ID `data` to 'An error occurred.' if the request fails.
+
+## Using jQuery with Existing HTML
+
+You can easily integrate jQuery into your existing HTML projects to enhance functionality and interactivity.
+
+### Example: Toggling Content Visibility
+
+1. **HTML file (`index.html`)**:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle Content Example</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <button id="toggleButton">Toggle Content</button>
+    <div id="content">This is some content that can be toggled.</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+2. **JavaScript file (`script.js`)**:
+
+```javascript
+$(document).ready(function() {
+  $('#toggleButton').on('click', function() {
+    $('#content').toggle();
+  });
+});
+```
+
+#### Explanation:
+
+- **Document Ready Function**: `$(document).ready(function() { ... });`
+  - Ensures that the code inside runs only after the DOM is fully loaded.
+
+- **Attach Click Event Handler**: `$('#toggleButton').on('click', function() { ... });`
+  - `'#toggleButton'` selects the button with the ID `toggleButton`.
+  - `.on('click', function() { ... });` attaches a click event handler to the button.
+
+- **Toggle Visibility**: `$('#content').toggle();`
+  - `'#content'` selects the element with the ID `content`.
+  - `.toggle();` toggles the visibility of the selected element.
+
+## Conclusion
+
+jQuery is a powerful and versatile JavaScript library that simplifies many common tasks in web development, such as DOM manipulation, event handling, and Ajax requests.
+
+## Learn More (OPTIONAL)
+
+- Watch this [jQuery tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hNUJ0j6ccnOAcJIPoTRpO4) to see jQuery in action.
+
+### You're on your way to mastering jQuery! 🚀 Keep experimenting and integrating! 💻
