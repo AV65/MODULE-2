@@ -136,6 +136,6 @@ fetchMultipleData();
 
 - Check out this [video](https://drive.google.com/file/d/1ivlAmGRIOmpTG9Z7wKnDJrzS-lmaJCBC/view?usp=drive_link) by ByteGrad on how to use Fetch API.
 
-- Then watch this [video](https://www.youtube.com/watch?v=V_Kr9OSfDeU) where he uses `async` and `await`. This video will illustrate the difference between using Traditional Fetch API and the modern format of using Fetch API with `async` and `await`.
+- Then watch this [video](https://drive.google.com/file/d/1GQLPYMrl-B9StT_yN9-yAeSRGu2RR0C_/view?usp=drive_link) where he uses `async` and `await`. This video will illustrate the difference between using Traditional Fetch API and the modern format of using Fetch API with `async` and `await`.
 
 ### You're on your way to mastering asynchronous programming with `async` and `await`! 🚀 Keep experimenting and integrating! 💻
