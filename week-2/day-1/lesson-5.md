@@ -134,7 +134,7 @@ fetchMultipleData();
 
 ## Learn More
 
-- Check out this [video](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await) by ByteGrad on how to use Fetch API.
+- Check out this [video](https://drive.google.com/file/d/1ivlAmGRIOmpTG9Z7wKnDJrzS-lmaJCBC/view?usp=drive_link) by ByteGrad on how to use Fetch API.
 
 - Then watch this [video](https://www.youtube.com/watch?v=V_Kr9OSfDeU) where he uses `async` and `await`. This video will illustrate the difference between using Traditional Fetch API and the modern format of using Fetch API with `async` and `await`.
 
