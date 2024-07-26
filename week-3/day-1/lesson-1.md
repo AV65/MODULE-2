@@ -1,45 +1,160 @@
-# Lesson 1 - Web Development Terminologies
+# Lesson 1 - TypeScript
 
-## Learning objectives
+## Learning Objectives
 
-- Understand some terminologies related to web development.
+- Understand what TypeScript is and why it is used.
+- Learn the basic syntax and features of TypeScript.
+- Explore how TypeScript enhances JavaScript development.
 
+## Introduction
 
-## Terminologies
+TypeScript is a strongly typed superset of JavaScript that adds static types to the language. Developed by Microsoft, TypeScript helps developers catch errors early in the development process, making code more reliable and maintainable. It compiles to plain JavaScript, which means it can run in any environment that JavaScript can.
 
-1. **Frontend**: The part of the application that users interact with directly. It encompasses everything that the user sees and interacts with on their screen.
+## What is TypeScript?
 
-2. **Backend**: The server-side of the application. It manages data storage, business logic, authentication, and interacts with the frontend to deliver the necessary data and functionality.
+TypeScript extends JavaScript by adding types. Types allow you to define the shape of your data and catch errors at compile-time rather than at runtime. This leads to more robust and readable code.
 
-3. **Client**: Refers to the user's device or web browser that interacts with the frontend of the application.
+### Key Benefits of TypeScript
 
-4. **Server**: A remote computer or system that provides data, resources, or services to other computers, known as clients, over a network.
+- **Static Typing**: TypeScript adds optional static types to JavaScript, enabling you to catch type-related errors at compile-time.
+- **Enhanced IDE Support**: With TypeScript, IDEs can provide better autocompletion, navigation, and refactoring.
+- **Improved Maintainability**: TypeScript helps you write more maintainable code by making it easier to understand and reason about.
 
-5. **Database**: A structured collection of data. In web development, databases are commonly used to store and manage data in a structured format, allowing for efficient retrieval, updating, and querying of data.
+## Setting Up TypeScript
 
-6. **API (Application Programming Interface)**: A set of rules and protocols that allows different software applications to communicate with each other. In web development, APIs are commonly used to enable communication between the frontend and backend of an application.
+To start using TypeScript, you need to install it. You can do this globally via npm:
 
-7. **Frontend Frameworks/Libraries**: Tools used to streamline and simplify the process of building user interfaces. Examples include React, Angular, and Vue.js.
+```bash
+npm install -g typescript
+```
 
-8. **Backend Frameworks/Libraries**: Tools used to streamline and simplify the process of building server-side applications. Examples include Express.js (for Node.js), Django (for Python), and Ruby on Rails (for Ruby).
+Then, you can create a TypeScript file (`.ts` extension) and compile it to JavaScript using the TypeScript compiler (`tsc`).
 
-9. **IDE (Integrated Development Environment)**: A software application that provides comprehensive facilities to programmers for software development. Popular examples include Visual Studio Code, IntelliJ IDEA, and PyCharm.
+### Example: Hello World in TypeScript
 
-10. **Version Control**: The practice of tracking and managing changes to code, documents, or any other set of files. It allows multiple developers to collaborate on a project efficiently and effectively. Git is the most commonly used version control system.
+1. Create a file named `hello.ts`.
 
-11. **Deployment**: The process of making a software application available for use. It involves packaging and configuring the application's code, dependencies, and resources so that it can be run on a server or deployed to a cloud platform for public access.
+```typescript
+function greet(name: string): string {
+  return `Hello, ${name}!`;
+}
 
+const user = 'World';
+console.log(greet(user));
+```
 
-## Learn more
+2. Compile the TypeScript file to JavaScript.
 
-- Read [this article](https://www.digitalsilk.com/digital-trends/web-development-terms/) by DigitalSilk to learn more terminologies.
+```bash
+tsc hello.ts
+```
 
-### Note:
-Learning these terminologies is important for two main reasons
-- **Clear Communication:** Understanding these terms allows developers to communicate effectively with each other. It ensures that everyone involved in a project understands the concepts being discussed, reducing misunderstandings and streamlining collaboration.
+This will generate a `hello.js` file that you can run using Node.js.
 
-- **Efficient Learning:** When learning new technologies or frameworks, having a grasp of the fundamental concepts and terminology makes it easier to understand documentation, tutorials, and guides. It accelerates the learning process and helps developers become proficient in new technologies more quickly.
+```bash
+node hello.js
+```
 
-### Way to go SHEro! 🌟 You can move to the next lesson 😊
+## Basic TypeScript Features
 
+### 1. Types
 
+TypeScript allows you to explicitly specify types for variables, function parameters, and return values.
+
+```typescript
+let isDone: boolean = false;
+let count: number = 42;
+let name: string = 'TypeScript';
+
+function add(a: number, b: number): number {
+  return a + b;
+}
+```
+
+### 2. Interfaces
+
+Interfaces define the shape of an object. They are used for type-checking the structure of objects.
+
+```typescript
+interface User {
+  name: string;
+  age: number;
+}
+
+const user: User = {
+  name: 'Alice',
+  age: 25,
+};
+```
+
+### 3. Classes
+
+TypeScript supports classes and object-oriented programming features.
+
+```typescript
+class Person {
+  name: string;
+
+  constructor(name: string) {
+    this.name = name;
+  }
+
+  greet(): string {
+    return `Hello, ${this.name}!`;
+  }
+}
+
+const person = new Person('Bob');
+console.log(person.greet());
+```
+
+### 4. Generics
+
+Generics allow you to create reusable components that work with any data type.
+
+```typescript
+function identity<T>(arg: T): T {
+  return arg;
+}
+
+const number = identity<number>(42);
+const word = identity<string>('Hello');
+```
+
+## Using TypeScript with Existing JavaScript Projects
+
+You can gradually adopt TypeScript in an existing JavaScript project by renaming your `.js` files to `.ts` and fixing any type errors. TypeScript's type inference can help you get started without requiring you to annotate every variable.
+
+### Example: Migrating a JavaScript File to TypeScript
+
+1. **JavaScript file (`example.js`)**:
+
+```javascript
+function sayHello(name) {
+  return `Hello, ${name}!`;
+}
+
+const user = 'TypeScript';
+console.log(sayHello(user));
+```
+
+2. **TypeScript file (`example.ts`)**:
+
+```typescript
+function sayHello(name: string): string {
+  return `Hello, ${name}!`;
+}
+
+const user: string = 'TypeScript';
+console.log(sayHello(user));
+```
+
+## Conclusion
+
+TypeScript is a powerful tool that brings static typing to JavaScript, helping you catch errors early and write more maintainable code.
+
+### You're on your way to mastering TypeScript! 🚀 Keep experimenting and integrating! 💻
+
+## Learn More (OPTIONAL)
+
+- Watch this [TypeScript tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gNhFQgS4edYLqP7LkZcFMN) to see TypeScript in action
