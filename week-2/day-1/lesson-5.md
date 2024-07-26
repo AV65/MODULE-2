@@ -1,9 +1,5 @@
 # Lesson 5 - Understanding `async` and `await` in JavaScript ⏳
 
-<div style="text-align:center;">
-    <img src="https://miro.medium.com/max/1400/1*2u0YozyhMP7CT8RW0cYiPA.png" alt="Async Await Illustration" style="width:30%;">
-</div>
-
 ## Learning Objectives
 
 - Understand what `async` and `await` are in JavaScript.
@@ -33,7 +29,7 @@ The `await` keyword can only be used inside an `async` function. It tells the fu
 ### Traditional Promise-Based Approach
 
 ```javascript
-function fetchData() {
+const fetchData = () => {
   return fetch('https://api.example.com/data')
     .then(response => {
       if (!response.ok) {
@@ -47,15 +43,16 @@ function fetchData() {
     .catch(error => {
       console.error('Error:', error);
     });
-}
+};
 
 fetchData();
+
 ```
 
 ### `async` and `await` Approach
 
 ```javascript
-async function fetchData() {
+const fetchData = async () => {
   try {
     const response = await fetch('https://api.example.com/data');
     if (!response.ok) {
@@ -66,7 +63,7 @@ async function fetchData() {
   } catch (error) {
     console.error('Error:', error);
   }
-}
+};
 
 fetchData();
 ```
@@ -91,7 +88,7 @@ fetchData();
 ### Example: Fetching User Data
 
 ```javascript
-async function fetchUserData() {
+const fetchUserData = async () => {
   try {
     const response = await fetch('https://api.example.com/user');
     if (!response.ok) {
@@ -102,7 +99,7 @@ async function fetchUserData() {
   } catch (error) {
     console.error('Error fetching user data:', error);
   }
-}
+};
 
 fetchUserData();
 ```
@@ -112,7 +109,7 @@ fetchUserData();
 Sometimes, you might need to perform multiple asynchronous operations in sequence.
 
 ```javascript
-async function fetchMultipleData() {
+const fetchMultipleData = async () => {
   try {
     const response1 = await fetch('https://api.example.com/data1');
     const data1 = await response1.json();
@@ -124,7 +121,7 @@ async function fetchMultipleData() {
   } catch (error) {
     console.error('Error:', error);
   }
-}
+};
 
 fetchMultipleData();
 ```
@@ -137,7 +134,8 @@ fetchMultipleData();
 
 ## Learn More
 
-- Check out this [Async/Await Tutorial](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await) by MDN Web Docs for an in-depth guide.
-- Explore this [video tutorial](https://www.youtube.com/watch?v=V_Kr9OSfDeU) for a visual explanation of async and await in JavaScript.
+- Check out this [video](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await) by ByteGrad on how to use Fetch API.
+
+- Then watch this [video](https://www.youtube.com/watch?v=V_Kr9OSfDeU) where he uses `async` and `await`. This video will illustrate the difference between using Traditional Fetch API and the modern format of using Fetch API with `async` and `await`.
 
 ### You're on your way to mastering asynchronous programming with `async` and `await`! 🚀 Keep experimenting and integrating! 💻
