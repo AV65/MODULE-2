@@ -1,4 +1,4 @@
-# Lesson 8 - Introduction to jQuery
+# Lesson 2 - Introduction to jQuery
 
 ## Learning Objectives
 
