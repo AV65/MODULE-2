@@ -181,6 +181,6 @@ Unit testing is an essential practice in modern JavaScript development. It helps
 
 ## Learn More
 
-- Watch this [Jest Videos](https://www.youtube.com/watch?v=FgnxcUQ5vho) by Web Dev Simplified
+- Watch this [Jest Videos](https://www.youtube.com/watch?v=FgnxcUQ5vho) by Web Dev Simplified.
 
 ### You're on your way to mastering unit testing in JavaScript! 🚀 Keep experimenting and integrating! 💻
