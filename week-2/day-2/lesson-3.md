@@ -1,1 +1,1 @@
-Project reserved for completeion and PR request
+Project reserved for completeion and PR request.
