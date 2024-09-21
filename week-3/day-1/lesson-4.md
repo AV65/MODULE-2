@@ -1,9 +1,5 @@
 # Lesson 4 - Methods of Fetching APIs
 
-<div style="text-align:center;">
-    <img src="https://miro.medium.com/v2/resize:fit:1200/format:webp/1*ckZRly4OKv0uKQ5YtKtv4A.png" alt="API Fetch Methods" style="width:30%;">
-</div>
-
 ## Learning Objectives
 
 - Learn about three common ways to fetch data from APIs: XML, Axios, and Fetch API.
