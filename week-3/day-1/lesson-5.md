@@ -1,186 +1,141 @@
-# Lesson 5 - Introduction to Unit Testing in JavaScript
+# Lesson 5 - Understanding `async` and `await` in JavaScript ⏳
 
 ## Learning Objectives
 
-- Understand what unit testing is and why it is important.
-- Learn the basics of writing unit tests in JavaScript.
-- Explore common tools and frameworks for unit testing in JavaScript.
+- Understand what `async` and `await` are in JavaScript.
+- Learn how to use `async` and `await` to handle asynchronous operations.
+- Explore examples to see how `async` and `await` work in practice.
 
-## Introduction
+## What are `async` and `await`?
 
-Unit testing is a software testing method where individual units or components of software are tested in isolation. The purpose is to validate that each unit of the software performs as expected. In JavaScript, unit testing is essential for ensuring code quality, catching bugs early, and facilitating maintenance.
+JavaScript is a language that runs in the browser and handles multiple tasks at once. Sometimes, you need to wait for one task to finish before starting another. This is where `async` and `await` come in. They make it easier to work with asynchronous operations, allowing you to write code that looks more like traditional, synchronous code.
 
-## What is Unit Testing?
+### `async` Keyword
 
-Unit testing involves writing test cases for small, self-contained pieces of code (units). These tests help ensure that each unit functions correctly. Unit tests are usually automated and run frequently to catch errors early in the development process.
+The `async` keyword is used to declare an asynchronous function. When a function is declared with `async`, it automatically returns a promise. This means that the function will always return a value, but it might take some time to do so.
 
-### Key Benefits of Unit Testing
+### `await` Keyword
 
-- **Early Bug Detection**: Catch and fix bugs early in the development cycle.
-- **Improved Code Quality**: Ensure that each unit of code works as intended.
-- **Facilitates Refactoring**: Make changes with confidence, knowing that existing functionality is tested.
-- **Documentation**: Tests serve as documentation for the expected behavior of code.
+The `await` keyword can only be used inside an `async` function. It tells the function to wait for a promise to resolve (finish) before moving on to the next line of code. This makes your code easier to read and write because it looks more like traditional, step-by-step code.
 
-## Setting Up a Unit Testing Environment
+## Why Use `async` and `await`?
 
-To start unit testing in JavaScript, you need to set up a testing environment. Common tools and frameworks include:
+- **Readable Code**: `async` and `await` make asynchronous code look and behave like synchronous code, which is easier to read and understand.
+- **Error Handling**: It simplifies error handling when working with promises.
+- **Avoid Callback Hell**: Helps avoid the deeply nested callbacks known as "callback hell."
 
-- **Jest**: A testing framework developed by Facebook, commonly used with React.
-- **Mocha**: A flexible testing framework that can be paired with various assertion libraries.
-- **Chai**: An assertion library often used with Mocha.
-- **Jasmine**: A behavior-driven development framework for testing JavaScript code.
+## Example: Using `async` and `await`
 
-### Installing Jest
-
-Jest is a popular choice for unit testing in JavaScript. You can install it via npm:
-
-```bash
-npm install --save-dev jest
-```
-
-Then, add a test script to your `package.json`:
-
-```json
-"scripts": {
-  "test": "jest"
-}
-```
-
-## Writing Your First Unit Test with Jest
-
-Let's write a simple unit test using Jest. Create a file named `sum.js`:
+### Traditional Promise-Based Approach
 
 ```javascript
-function sum(a, b) {
-  return a + b;
-}
+const fetchData = () => {
+  return fetch('https://api.example.com/data')
+    .then(response => {
+      if (!response.ok) {
+        throw new Error('Network response was not ok');
+      }
+      return response.json();
+    })
+    .then(data => {
+      console.log(data);
+    })
+    .catch(error => {
+      console.error('Error:', error);
+    });
+};
 
-module.exports = sum;
-```
-
-### Explanation of the Code
-
-1. **sum.js**:
-   - `function sum(a, b) { return a + b; }`: Defines a function that returns the sum of two numbers.
-   - `module.exports = sum;`: Exports the `sum` function so it can be imported in the test file.
-
-Next, create a test file named `sum.test.js`:
-
-```javascript
-const sum = require('./sum');
-
-test('adds 1 + 2 to equal 3', () => {
-  expect(sum(1, 2)).toBe(3);
-});
-```
-
-### Explanation of the Code
-
-2. **sum.test.js**:
-   - `const sum = require('./sum');`: Imports the `sum` function from `sum.js`.
-   - `test('adds 1 + 2 to equal 3', () => { ... });`: Defines a test case with a description. The `test` function takes two arguments: a string describing the test, and a callback function containing the test logic.
-   - `expect(sum(1, 2)).toBe(3);`: Uses Jest's `expect` function to create an assertion. It checks that the result of `sum(1, 2)` is equal to `3`. The `toBe` matcher is used to compare primitive values.
-
-### Running the Test
-
-Run the test using the following command:
-
-```bash
-npm test
-```
-
-You should see an output indicating that the test passed:
+fetchData();
 
 ```
-PASS  ./sum.test.js
-✓ adds 1 + 2 to equal 3 (5ms)
-```
 
-## Advanced Unit Testing Concepts
-
-### Mocking
-
-Mocking is a technique used to replace real objects with mock objects in unit tests. This is useful for testing code in isolation without dependencies on external systems.
-
-Let's create a file named `fetchData.js`:
+### `async` and `await` Approach
 
 ```javascript
 const fetchData = async () => {
-  // Simulating a fetch call
-  return { data: 'real data' };
+  try {
+    const response = await fetch('https://api.example.com/data');
+    if (!response.ok) {
+      throw new Error('Network response was not ok');
+    }
+    const data = await response.json();
+    console.log(data);
+  } catch (error) {
+    console.error('Error:', error);
+  }
 };
 
-module.exports = fetchData;
+fetchData();
 ```
 
-Next, create a test file named `fetchData.test.js`:
+### Detailed Explanation
+
+1. **Declare the Async Function**:
+   - `async function fetchData() { ... }`: Declares an asynchronous function.
+
+2. **Use `await` to Fetch Data**:
+   - `const response = await fetch('https://api.example.com/data');`: Waits for the fetch request to complete and assigns the response to the variable `response`.
+
+3. **Check Response and Parse JSON**:
+   - `if (!response.ok) { throw new Error('Network response was not ok'); }`: Checks if the response is okay. If not, it throws an error.
+   - `const data = await response.json();`: Waits for the response to be parsed as JSON and assigns it to the variable `data`.
+
+4. **Handle Errors**:
+   - `catch (error) { console.error('Error:', error); }`: Catches any errors that occur during the fetch or JSON parsing and logs them to the console.
+
+## Additional Examples
+
+### Example: Fetching User Data
 
 ```javascript
-const fetchData = require('./fetchData');
-jest.mock('./fetchData'); // Mock the fetchData module
-
-test('fetches data successfully', async () => {
-  fetchData.mockResolvedValue({ data: 'test data' }); // Mock implementation
-  const result = await fetchData();
-  expect(result.data).toBe('test data');
-});
-```
-
-### Explanation of the Code
-
-1. **fetchData.js**:
-   - `const fetchData = async () => { return { data: 'real data' }; };`: Defines an asynchronous function simulating a fetch call that returns an object with data.
-
-2. **fetchData.test.js**:
-   - `const fetchData = require('./fetchData');`: Imports the `fetchData` function from `fetchData.js`.
-   - `jest.mock('./fetchData');`: Mocks the `fetchData` module using Jest's `jest.mock` function.
-   - `fetchData.mockResolvedValue({ data: 'test data' });`: Defines the mock implementation of `fetchData` to return a specific value.
-   - `const result = await fetchData();`: Calls the mocked `fetchData` function and waits for the promise to resolve.
-   - `expect(result.data).toBe('test data');`: Asserts that the result's data matches the mocked value.
-
-### Testing Asynchronous Code
-
-When testing asynchronous code, you can use `async/await` or return a promise.
-
-Create a file named `asyncFetch.js`:
-
-```javascript
-const fetchData = async () => {
-  return 'data';
+const fetchUserData = async () => {
+  try {
+    const response = await fetch('https://api.example.com/user');
+    if (!response.ok) {
+      throw new Error('Network response was not ok');
+    }
+    const user = await response.json();
+    console.log(user);
+  } catch (error) {
+    console.error('Error fetching user data:', error);
+  }
 };
 
-module.exports = fetchData;
+fetchUserData();
 ```
 
-Next, create a test file named `asyncFetch.test.js`:
+### Example: Sequential Asynchronous Operations
+
+Sometimes, you might need to perform multiple asynchronous operations in sequence.
 
 ```javascript
-const fetchData = require('./asyncFetch');
+const fetchMultipleData = async () => {
+  try {
+    const response1 = await fetch('https://api.example.com/data1');
+    const data1 = await response1.json();
+    console.log('Data 1:', data1);
 
-test('fetches data asynchronously', async () => {
-  const data = await fetchData();
-  expect(data).toBe('data');
-});
+    const response2 = await fetch('https://api.example.com/data2');
+    const data2 = await response2.json();
+    console.log('Data 2:', data2);
+  } catch (error) {
+    console.error('Error:', error);
+  }
+};
+
+fetchMultipleData();
 ```
 
-### Explanation of the Code
+## Key Terms
 
-1. **asyncFetch.js**:
-   - `const fetchData = async () => { return 'data'; };`: Defines an asynchronous function that returns a string.
-
-2. **asyncFetch.test.js**:
-   - `const fetchData = require('./asyncFetch');`: Imports the `fetchData` function from `asyncFetch.js`.
-   - `test('fetches data asynchronously', async () => { ... });`: Defines a test case for asynchronous code.
-   - `const data = await fetchData();`: Calls the `fetchData` function and waits for the promise to resolve.
-   - `expect(data).toBe('data');`: Asserts that the returned data matches the expected value.
-
-
-## Conclusion
-
-Unit testing is an essential practice in modern JavaScript development. It helps ensure code quality, catch bugs early, and make code maintenance easier. By understanding the basics of unit testing and using tools like Jest, you can write effective tests and improve your development workflow.
+1. **`async`**: A keyword used to declare an asynchronous function that returns a promise.
+2. **`await`**: A keyword that pauses the execution of an async function, waiting for a promise to resolve.
+3. **Promise**: An object representing the eventual completion or failure of an asynchronous operation.
 
 ## Learn More
 
-- Watch this [Jest Videos](https://www.youtube.com/watch?v=FgnxcUQ5vho) by Web Dev Simplified.
+- Check out this [video](https://drive.google.com/file/d/1ivlAmGRIOmpTG9Z7wKnDJrzS-lmaJCBC/view?usp=drive_link) by ByteGrad on how to use Fetch API.
 
-### You're on your way to mastering unit testing in JavaScript! 🚀 Keep experimenting and integrating! 💻
+- Then watch this [video](https://drive.google.com/file/d/1GQLPYMrl-B9StT_yN9-yAeSRGu2RR0C_/view?usp=drive_link) where he uses `async` and `await`. This video will illustrate the difference between using Traditional Fetch API and the modern format of using Fetch API with `async` and `await`.
+
+### You're on your way to mastering asynchronous programming with `async` and `await`! 🚀 Keep experimenting and integrating! 💻

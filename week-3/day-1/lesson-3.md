@@ -1,278 +1,133 @@
-# Lesson 3 - Introduction to Webpack
+# Lesson 3 - Understanding HTTP Requests: Communicating on the Web
 
 ## Learning Objectives
 
-- Understand what Webpack is and why it is used.
-- Learn the basic concepts and features of Webpack.
-- Explore how to set up and configure Webpack for a JavaScript project.
+- Understand what an HTTP request is and why it is important.
+- Learn about different types of HTTP requests.
+- Get familiar with basic terms and concepts related to HTTP requests.
 
-## Introduction
+## What is an HTTP Request? 🤔
 
-Webpack is a powerful and flexible module bundler for JavaScript applications. It takes modules with dependencies and generates static assets representing those modules. Webpack simplifies the process of bundling and optimizing assets like JavaScript, CSS, and HTML, making it a crucial tool for modern web development.
+HTTP (Hypertext Transfer Protocol) is the foundation of data communication on the web. An HTTP request is how a client (such as a web browser) asks a server to send or receive data. 
 
-## What is Webpack?
+Think of it like sending a letter (the request) to a friend (the server) asking for information or sending information, and then getting a response (the reply) back.
 
-Webpack is a static module bundler for JavaScript applications. When Webpack processes an application, it recursively builds a dependency graph that includes every module the application needs, then packages all those modules into one or more bundles.
+## Why HTTP Requests Matter
 
-### Key Benefits of Webpack
+HTTP requests are crucial for:
+- Browsing websites.
+- Fetching and sending data between clients and servers.
+- Powering APIs and enabling apps to communicate with each other.
 
-- **Module Bundling**: Webpack bundles various assets like JavaScript, CSS, and HTML into a single output file.
-- **Code Splitting**: Webpack can split code into smaller chunks, which can be loaded on demand.
-- **Hot Module Replacement**: Webpack can replace, add, or remove modules while an application is running without a full reload.
-- **Optimization**: Webpack provides various optimization features like minification, tree shaking, and lazy loading.
+## How HTTP Requests Work
 
-## Setting Up Webpack
+Here’s a simple breakdown:
 
-To start using Webpack, you need to install it and create a basic configuration file.
+1. **Client Request**: The client sends an HTTP request to the server.
+2. **Server Processing**: The server processes the request.
+3. **Server Response**: The server sends back an HTTP response to the client.
 
-### Installing Webpack
+## Types of HTTP Requests
 
-Install Webpack and Webpack CLI via npm:
+There are several types of HTTP requests, known as methods. The most common ones are:
 
-```bash
-npm install --save-dev webpack webpack-cli
-```
+1. **GET**: Requests data from the server.
+2. **POST**: Submits data to the server.
+3. **PUT**: Updates existing data on the server.
+4. **DELETE**: Deletes data from the server.
 
-### Creating a Basic Configuration
+### Example: Using HTTP GET Request
 
-Create a `webpack.config.js` file in the root of your project. This file will contain the configuration for Webpack.
-
-```javascript
-const path = require('path');
-
-module.exports = {
-  entry: './src/index.js',
-  output: {
-    filename: 'bundle.js',
-    path: path.resolve(__dirname, 'dist'),
-  },
-  mode: 'development',
-};
-```
-
-#### Explanation:
-
-- **Entry**: The entry point indicates which module Webpack should use to begin building out its internal dependency graph.
-  - `entry: './src/index.js',`: The entry point is `src/index.js`.
-
-- **Output**: The output property tells Webpack where to emit the bundles it creates and how to name these files.
-  - `filename: 'bundle.js',`: The output filename is `bundle.js`.
-  - `path: path.resolve(__dirname, 'dist'),`: The output directory is `dist`.
-
-- **Mode**: The mode tells Webpack to use its built-in optimizations accordingly.
-  - `mode: 'development',`: Sets the mode to development for easier debugging.
-
-### Example: Basic Webpack Setup
-
-1. **Project Structure**:
-
-```
-my-webpack-project
-│
-├── src
-│   └── index.js
-├── dist
-│   └── index.html
-├── webpack.config.js
-└── package.json
-```
-
-2. **Source File (`src/index.js`)**:
+Let’s break down a simple example of how your web browser might use a GET request to get data from a server.
 
 ```javascript
-const message = 'Hello, Webpack!';
-console.log(message);
+fetch('https://api.example.com/data')
+  .then(response => response.json())
+  .then(data => console.log(data))
+  .catch(error => console.error('Error:', error));
 ```
 
-3. **HTML File (`dist/index.html`)**:
+### Detailed Explanation
 
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Webpack Example</title>
-</head>
-<body>
-    <script src="bundle.js"></script>
-</body>
-</html>
-```
+1. **`fetch('https://api.example.com/data')`**:
+   - This line sends a GET request to the URL `https://api.example.com/data`.
 
-### Building the Project
+2. **`.then(response => response.json())`**:
+   - Once the server responds, this line converts the response to JSON format.
 
-Run Webpack to bundle the project:
+3. **`.then(data => console.log(data))`**:
+   - This line prints the received data to the console.
 
-```bash
-npx webpack
-```
+4. **`.catch(error => console.error('Error:', error))`**:
+   - If something goes wrong, this line catches the error and prints an error message.
 
-This will generate the `bundle.js` file in the `dist` directory.
+### Example of JSON Data from the Server
 
-## Advanced Webpack Features
+Here’s what the data from the server might look like in JSON format:
 
-### 1. Loaders
-
-Loaders allow Webpack to process other types of files beyond JavaScript, such as CSS, images, and more.
-
-#### Example: Adding a CSS Loader
-
-1. Install the necessary loader:
-
-```bash
-npm install --save-dev style-loader css-loader
-```
-
-2. Update `webpack.config.js`:
-
-```javascript
-const path = require('path');
-
-module.exports = {
-  entry: './src/index.js',
-  output: {
-    filename: 'bundle.js',
-    path: path.resolve(__dirname, 'dist'),
-  },
-  mode: 'development',
-  module: {
-    rules: [
-      {
-        test: /\.css$/,
-        use: ['style-loader', 'css-loader'],
-      },
-    ],
-  },
-};
-```
-
-3. Create a CSS file (`src/styles.css`):
-
-```css
-body {
-  background-color: lightblue;
+```json
+{
+  "id": 1,
+  "name": "John Doe",
+  "email": "john.doe@example.com"
 }
 ```
 
-4. Import the CSS file in `index.js`:
+### Detailed Explanation of JSON Data
+
+This JSON data is structured in a simple, readable format. It contains information about a user.
+
+1. **User Information**:
+   - `"id": 1`: This is the user's ID.
+   - `"name": "John Doe"`: This is the user's name.
+   - `"email": "john.doe@example.com"`: This is the user's email.
+
+By structuring data this way, servers make it easy for clients to understand and use the information. Each piece of data is labeled clearly, so there's no confusion about what each value represents.
+
+### Accessing Specific Data in JSON
+
+If a user wants to get the name from the JSON data, they can access it using the following code:
 
 ```javascript
-import './styles.css';
-
-const message = 'Hello, Webpack!';
-console.log(message);
+fetch('https://api.example.com/data')
+  .then(response => response.json())
+  .then(data => {
+    const name = data.name;
+    console.log('User name:', name);
+  })
+  .catch(error => console.error('Error:', error));
 ```
 
-### 2. Plugins
+### Detailed Explanation of Accessing JSON Data
 
-Plugins extend Webpack's functionality. They can be used for tasks like bundle optimization, asset management, and injection of environment variables.
+1. **Fetch the Data**:
+   - The code starts by fetching data from the API endpoint `https://api.example.com/data`.
 
-#### Example: Using the HtmlWebpackPlugin
+2. **Convert Response to JSON**:
+   - The `response.json()` method converts the API response to a JSON object.
 
-1. Install the plugin:
+3. **Access the Name**:
+   - The `data.name` line accesses the `name` value in the JSON data.
+   - The `name` value is then stored in a variable called `name`.
 
-```bash
-npm install --save-dev html-webpack-plugin
-```
+4. **Display the Name**:
+   - The `console.log('User name:', name)` line prints the user name to the console.
 
-2. Update `webpack.config.js`:
+By following these steps, you can extract specific pieces of information from the JSON data returned by an API.
 
-```javascript
-const path = require('path');
-const HtmlWebpackPlugin = require('html-webpack-plugin');
+## Key Terms
 
-module.exports = {
-  entry: './src/index.js',
-  output: {
-    filename: 'bundle.js',
-    path: path.resolve(__dirname, 'dist'),
-  },
-  mode: 'development',
-  module: {
-    rules: [
-      {
-        test: /\.css$/,
-        use: ['style-loader', 'css-loader'],
-      },
-    ],
-  },
-  plugins: [
-    new HtmlWebpackPlugin({
-      template: './src/index.html',
-    }),
-  ],
-};
-```
+1. **Endpoint**: The URL where the client sends an HTTP request. It's like the address where the letter is sent.
+2. **Request Header**: Additional information sent with the request, like who is sending it and what format they expect the response to be in.
+3. **Response**: The data the server sends back to the client. It includes a status code and any requested data.
+4. **Status Code**: A number that tells the client what happened with their request. Common ones are:
+   - `200 OK`: The request was successful.
+   - `404 Not Found`: The requested resource was not found.
+   - `500 Internal Server Error`: There was a server error processing the request.
 
-3. Move `dist/index.html` to `src/index.html` and update its content:
+## Learn More
 
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Webpack Example</title>
-</head>
-<body>
-    <script src="bundle.js"></script>
-</body>
-</html>
-```
+- Check out this [video](https://drive.google.com/file/d/1WbBrUU028ZzfvTyveiRyo_ooXXLR5amM/view?usp=drive_link) about HTTP requests.
 
-### 3. Development Server
 
-Webpack Dev Server provides a simple web server and the ability to use live reloading.
-
-1. Install the development server:
-
-```bash
-npm install --save-dev webpack-dev-server
-```
-
-2. Update `webpack.config.js`:
-
-```javascript
-const path = require('path');
-const HtmlWebpackPlugin = require('html-webpack-plugin');
-
-module.exports = {
-  entry: './src/index.js',
-  output: {
-    filename: 'bundle.js',
-    path: path.resolve(__dirname, 'dist'),
-  },
-  mode: 'development',
-  module: {
-    rules: [
-      {
-        test: /\.css$/,
-        use: ['style-loader', 'css-loader'],
-      },
-    ],
-  },
-  plugins: [
-    new HtmlWebpackPlugin({
-      template: './src/index.html',
-    }),
-  ],
-  devServer: {
-    contentBase: path.join(__dirname, 'dist'),
-    compress: true,
-    port: 9000,
-  },
-};
-```
-
-3. Start the development server:
-
-```bash
-npx webpack serve
-```
-
-## Conclusion
-
-Webpack is a powerful tool that helps you bundle and optimize assets for your JavaScript applications. It provides a modular and flexible approach to managing dependencies and builds, making it an essential tool for modern web development.
-
-### You're on your way to mastering Webpack! 🚀 Keep experimenting and integrating! 💻
+### You're on your way to mastering HTTP requests! 🚀 Keep exploring and practicing! 💻

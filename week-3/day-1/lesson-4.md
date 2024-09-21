@@ -1,115 +1,141 @@
-# Lesson 4 - Introduction to Wireframing
+# Lesson 4 - Methods of Fetching APIs
+
+<div style="text-align:center;">
+    <img src="https://miro.medium.com/v2/resize:fit:1200/format:webp/1*ckZRly4OKv0uKQ5YtKtv4A.png" alt="API Fetch Methods" style="width:30%;">
+</div>
 
 ## Learning Objectives
 
-- Understand what a wireframe is and why it is used.
-- Learn the basic elements and principles of wireframing.
-- Explore the benefits of using wireframes in the development process.
+- Learn about three common ways to fetch data from APIs: XML, Axios, and Fetch API.
+- Understand the advantages and use cases for each method.
+- Discover why Fetch API is often the preferred method.
 
-## Introduction
+## Fetching Data from APIs
 
-Wireframing is a crucial step in the web and app design process. It involves creating a simple, visual guide that outlines the structure and layout of a web page or app interface. Wireframes focus on the placement of elements, navigation, and functionality, rather than on design details like colors and typography.
+When you want to get data from an API, there are several methods you can use. Here, we’ll explore three popular ones: XML, Axios, and Fetch API.
 
-## What is a Wireframe?
+### 1. Using XML (XMLHttpRequest)
 
-A wireframe is a low-fidelity visual representation of a web page or app interface. It serves as a blueprint for the design and development process, helping stakeholders and team members understand the layout and functionality of a project before moving into more detailed design and development stages.
+XMLHttpRequest (XHR) is an older method for making HTTP requests. It’s a bit more complex and less modern compared to newer methods.
 
-### Key Benefits of Wireframing
+#### Example: Fetching Data with XMLHttpRequest
 
-- **Clarity**: Provides a clear and simple layout of a page’s structure.
-- **Communication**: Helps communicate design ideas and concepts to stakeholders and team members.
-- **Efficiency**: Saves time and resources by identifying potential issues early in the design process.
-- **Focus on Usability**: Ensures that the user experience is considered from the beginning.
-
-## Basic Elements of a Wireframe
-
-Wireframes typically include the following elements:
-
-- **Header**: Contains the logo, navigation menu, and sometimes a search bar.
-- **Footer**: Includes contact information, social media links, and additional navigation links.
-- **Content Area**: The main part of the page where the primary content is displayed.
-- **Sidebar**: Optional area for additional navigation, ads, or other content.
-- **Buttons and Links**: Interactive elements that allow users to navigate or perform actions.
-- **Placeholders**: Indicate where images, videos, or other media will be placed.
-
-### Example of a Simple Wireframe
-
-```
----------------------------------
-|          Header                |
-|  Logo     |  Nav Menu  | Search|
----------------------------------
-| Sidebar   |  Main Content      |
-|           |                    |
-|           |                    |
----------------------------------
-|          Footer                |
-|  Contact Info  |  Social Links |
----------------------------------
+```javascript
+var xhr = new XMLHttpRequest();
+xhr.open('GET', 'https://api.example.com/data', true);
+xhr.onreadystatechange = function () {
+  if (xhr.readyState === XMLHttpRequest.DONE) {
+    if (xhr.status === 200) {
+      var data = JSON.parse(xhr.responseText);
+      console.log(data);
+    } else {
+      console.error('Error:', xhr.status);
+    }
+  }
+};
+xhr.send();
 ```
 
-## Tools for Viewing Wireframes
+#### Explanation
 
-There are many tools available for viewing wireframes, ranging from simple PDF viewers to sophisticated collaborative design platforms. Here are some popular wireframing tools that you may encounter:
+1. **`xhr.open('GET', 'https://api.example.com/data', true)`**:
+   - This line sets up the request. `GET` is the method, the URL is where to send the request, and `true` means the request is asynchronous.
 
-- **Balsamiq**: Known for its low-fidelity, sketch-like wireframes.
-- **Sketch**: A vector design tool popular among UI/UX designers.
-- **Adobe XD**: A versatile design tool for wireframes, prototypes, and high-fidelity designs.
-- **Figma**: A collaborative design tool that works in the browser.
-- **Axure RP**: A powerful tool for creating wireframes and prototypes.
+2. **`xhr.onreadystatechange`**:
+   - This function is called whenever the state of the request changes.
 
-## Detailed Example: Understanding a Wireframe
+3. **`xhr.readyState === XMLHttpRequest.DONE`**:
+   - Checks if the request is complete.
 
-Let's walk through an example of interpreting a wireframe for a landing page.
+4. **`xhr.status === 200`**:
+   - Checks if the request was successful.
 
-### Example: Wireframe of a Landing Page
+5. **`xhr.responseText`**:
+   - Contains the response data, which is converted from JSON to a JavaScript object.
 
+### 2. Using Axios
+
+Axios is a modern JavaScript library that simplifies making HTTP requests. It’s more user-friendly and supports promises.
+
+#### Example: Fetching Data with Axios
+
+```javascript
+axios.get('https://api.example.com/data')
+  .then(response => {
+    console.log(response.data);
+  })
+  .catch(error => {
+    console.error('Error:', error);
+  });
 ```
----------------------------------
-|          Header               |
-|  Logo     |  Nav Menu  | Login |
----------------------------------
-|          Hero Image           |
-|  Headline   |  Subheadline     |
-|  Call-to-Action Button        |
----------------------------------
-| Features  |  Testimonials      |
-| Section   |  Section           |
----------------------------------
-|          Footer               |
-|  Contact Info  |  Social Links |
----------------------------------
+
+#### Explanation
+
+1. **`axios.get('https://api.example.com/data')`**:
+   - Sends a GET request to the specified URL.
+
+2. **`.then(response => { ... })`**:
+   - Handles the successful response, where `response.data` contains the data from the server.
+
+3. **`.catch(error => { ... })`**:
+   - Handles any errors that occur during the request.
+
+### 3. Using Fetch API (Preferred Method)
+
+Fetch API is a modern and flexible way to make HTTP requests. It’s built into most modern browsers and is often the preferred method due to its simplicity and support for promises.
+
+#### Example: Fetching Data with Fetch API
+
+```javascript
+fetch('https://api.example.com/data')
+  .then(response => {
+    if (!response.ok) {
+      throw new Error('Network response was not ok');
+    }
+    return response.json();
+  })
+  .then(data => {
+    console.log(data);
+  })
+  .catch(error => {
+    console.error('Error:', error);
+  });
 ```
 
-### Detailed Explanation
+#### Explanation
 
-1. **Header**: This section contains the logo, navigation menu, and login link. It provides navigation and access to different parts of the website.
-   - **Logo**: A placeholder for the website's logo.
-   - **Nav Menu**: A menu that links to other sections of the site.
-   - **Login**: A link or button for user authentication.
+1. **`fetch('https://api.example.com/data')`**:
+   - Sends a GET request to the specified URL.
 
-2. **Hero Image**: A large, attention-grabbing image at the top of the page. It often includes a headline, subheadline, and a call-to-action button.
-   - **Headline**: A bold, prominent text that grabs the user's attention.
-   - **Subheadline**: A smaller text that provides additional information about the headline.
-   - **Call-to-Action Button**: A button that encourages users to take a specific action, such as signing up or learning more.
+2. **`.then(response => { ... })`**:
+   - Handles the response. Checks if the response is successful with `response.ok`. Converts the response to JSON.
 
-3. **Features Section**: Highlights the key features of the product or service being promoted. Each feature may be accompanied by an icon or image and a brief description.
-   - **Feature**: A distinct benefit or characteristic of the product/service.
+3. **`.then(data => { ... })`**:
+   - Handles the data from the server.
 
-4. **Testimonials Section**: Displays user testimonials to build trust and credibility. Testimonials are usually presented in a way that is easy to read and scan.
-   - **Testimonial**: A quote or endorsement from a satisfied user.
+4. **`.catch(error => { ... })`**:
+   - Handles any errors that occur during the request.
 
-5. **Footer**: Contains contact information and links to social media profiles. It may also include additional navigation links.
-   - **Contact Info**: Address, phone number, and email.
-   - **Social Links**: Icons linking to social media profiles.
+## Why Fetch API is Preferred
 
-## Conclusion
+1. **Modern and Simplified**: Fetch API is designed to be simpler and more modern compared to XMLHttpRequest.
+2. **Promise-Based**: Fetch uses promises, which makes handling asynchronous operations easier and more readable.
+3. **Built-In**: Fetch is built into most modern browsers, so you don’t need to include extra libraries like Axios.
 
-Wireframing is an essential step in the web and app design process. It helps you visualize the structure and layout of a project, communicate ideas effectively, and identify potential issues early. By understanding the basic elements and principles of wireframing, you can better interpret wireframes and contribute to the development process.
+## Key Terms
+
+1. **XMLHttpRequest (XHR)**: An older method for making HTTP requests.
+2. **Axios**: A popular JavaScript library for making HTTP requests with a simpler syntax.
+3. **Fetch API**: A modern, built-in method for making HTTP requests with support for promises.
 
 ## Learn More
 
-- Check out this [video](https://www.youtube.com/watch?v=CbIMO5EcCD8) by Codecademy
+Watch these videos about:
 
-### You're on your way to mastering wireframing! 🚀 Keep experimenting and integrating! 💻
+- [XMLHttpRequest](https://www.youtube.com/watch?v=4K33w-0-p2c&t=1s)
 
+- [Fetch API](https://www.youtube.com/watch?v=23hrM4saaMk&t=7s)
+
+- [Axios](https://www.youtube.com/watch?v=qM4G1Ai2ZpE)
+
+### You're now equipped with different ways to fetch data from APIs! 🚀 Keep experimenting and choosing the best tool for your needs! 💻
