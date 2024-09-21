@@ -10,7 +10,7 @@
 
 - Use Git, GitHub and GitFlow professionally.
 - Understand how to parse a Figma design to create a UI.
-- Build a responsive Hotel website starting using Mobile First approach.
+- Build the mobile version of a website using Mobile First approach.
 - Ensure the website matches the provided Figma design precisely.
 - Make professional commits using best practices.
 - Create a Pull Request.
@@ -18,7 +18,7 @@
 
 ## Description
 
-Your travel website project is an opportunity to showcase your ability to build a responsive website from scratch using a mobile-first approach. This project will help you demonstrate your skills in web development, design interpretation, and responsive design techniques.
+Your travel website project is an opportunity to showcase your ability to build a website from scratch using a mobile-first approach. This project will help you demonstrate your skills in web development and design interpretation.
 
 By following the Figma design provided, you will create a hotel website that looks exactly like the template. This will include creating the mobile and desktop version.
 
