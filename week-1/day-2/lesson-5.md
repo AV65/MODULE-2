@@ -59,7 +59,7 @@ We have provided a Figma design template for your Hotel website. Please follow t
 3. The 3 REVIEWS should be included in the mobile view arranged vertically. Remember to render them dynamically.
 
 <div style="text-align:center;">
-    <img src="/assets/mobile_review.png" alt="header_search_bar" style="width:20%;">
+    <img src="/assets/mobile_review.png" alt="header_search_bar" style="width:50%;">
 </div>
 
 ### You're on your way to creating a stunning Hotel website! 🚀 Keep coding and exploring! 💻
