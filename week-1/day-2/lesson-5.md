@@ -62,6 +62,4 @@ We have provided a Figma design template for your Hotel website. Please follow t
     <img src="/assets/mobile_review.png" alt="header_search_bar" style="width:20%;">
 </div>
 
-**The remaining two reviews should be made visible when a user presses the MORE REVIEWS button. The button should toggle between VIEW MORE and VIEW LESS appropriately**
-
 ### You're on your way to creating a stunning Hotel website! 🚀 Keep coding and exploring! 💻
