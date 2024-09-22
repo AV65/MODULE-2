@@ -4,7 +4,7 @@
 ## Sneak Peek: Build a Recipe Website
 
 <div style="text-align:center;">
-    <img src="/assets/recipe_website.png" alt="Recipe Website" style="width:50%;">
+    <img src="/assets/recipe_website.png" alt="Recipe Website" style="width:60%;">
 </div>
 
 ## Learning Objectives
@@ -43,9 +43,11 @@ https://www.themealdb.com/api/json/v1/1/search.php?s=chicken
 7. **Make as many commits as you progress in your implementation.**
 8. **Remember to use HTML semantics as much as possible**
 9. **Remember to create feature branches as specified by GitFlow**
-10. **When you are done, create a Pull Request with professional messages and submit the project using this [LINK](https://elevatehercohort.com.ng/submission/)**
-11. **Await your code rerview and make changes where applicable**
-12. **When project is approved, merge into dev branch**
+10. **Add a professional READ ME file to the project**
+11. **Deploy the project on Render.com**
+12. **When you are done, create a Pull Request with professional messages and submit the project using this [LINK](https://elevatehercohort.com.ng/submission/)**
+13. **Await your code rerview and make changes where applicable**
+14. **When project is approved, merge into dev branch**
 
 *Remember, you have a MAXIMUM of 3 code reviews per project*
 
