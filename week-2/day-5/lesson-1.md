@@ -77,7 +77,7 @@ fetchUserData();
    - `userList.innerHTML = '';`: This clears any existing content in the `ul` element.
    - `users.forEach(user => { ... });`: This iterates over each user in the data.
    - `const listItem = document.createElement('li');`: This creates a new `li` element for each user.
-   - `listItem.textContent = `${user.name} (${user.email})`;`: This sets the text content of the `li` element to the user's name and email.
+   - `listItem.textContent = ${user.name} (${user.email});`: This sets the text content of the `li` element to the user's name and email.
    - `userList.appendChild(listItem);`: This adds the `li` element to the `ul` element.
 
 ### 4. Expected Output
