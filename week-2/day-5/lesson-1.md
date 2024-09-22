@@ -26,7 +26,7 @@ First, create a simple HTML structure where the data will be displayed. Save thi
 <body>
     <h1>Users</h1>
     <ul id="userList"></ul>
-
+    
     <script src="script.js"></script>
 </body>
 </html>
@@ -101,4 +101,4 @@ Watch this [video](https://www.youtube.com/watch?v=zUcc4vW-jsI&list=PLK5U0tyd34t
 
 You've learned how to fetch data from an API using the Fetch API in JavaScript and display it in an HTML document. This is a fundamental skill in web development that enables you to dynamically display data from various sources on your web pages. Keep experimenting and exploring more about the Fetch API and DOM manipulation to enhance your web development skills.
 
-### You're on your way to mastering data fetching with the Fetch API! 🚀 Keep experimenting and integrating! 💻
+### You're on your way to mastering data fetching with the Fetch API!!! 🚀 Keep experimenting and integrating! 💻
