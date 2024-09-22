@@ -77,4 +77,6 @@ https://www.themealdb.com/api/json/v1/1/search.php?s=chicken
 
 ---
 
+## When you are done, your website should look something like [THIS](https://recipe-website-k7wt.onrender.com/). Feel free to customize it with styling and colors of your choice.
+
 ### You're on your way to creating an amazing Recipe website! 🍽️ Keep coding and exploring! 💻
