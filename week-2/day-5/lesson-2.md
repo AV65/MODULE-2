@@ -139,5 +139,18 @@ When testing APIs in Postman, you’ll encounter various status codes:
 
 ---
 
+## Learn More
+
+Watch this [video](https://www.youtube.com/watch?v=tBhPTk5lksc) to see how to use POSTMAN to test TheMealDB API. You can visit TheMealDB website using this [LINK](https://www.themealdb.com/api.php)
+
+- [XMLHttpRequest](https://www.youtube.com/watch?v=4K33w-0-p2c&t=1s)
+
+- [Fetch API](https://www.youtube.com/watch?v=23hrM4saaMk&t=7s)
+
+- [Axios](https://www.youtube.com/watch?v=qM4G1Ai2ZpE)
+
+---
+
+
 ### You're on your way to mastering API testing with Postman! 🚀 Keep practicing and improving! 👩‍💻👨‍💻
 
