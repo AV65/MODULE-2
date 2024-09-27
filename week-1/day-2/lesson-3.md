@@ -1,7 +1,3 @@
-Sure! Below is the updated lesson with the resulting HTML for each example after the content has been rendered dynamically.
-
----
-
 # Lesson 3 - Dynamically Rendering Content using JavaScript 
 
 ## Learning Objectives
