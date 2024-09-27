@@ -22,7 +22,7 @@ Dynamic content is generated in real-time and can be adjusted based on various c
 
 ## Rendering Content Dynamically
 
-Rendering content dynamically helps avoid repetitive code and makes web development more efficient. Let's explore how to append content dynamically using `.innerHTML += ```, which allows for the easy addition of new content to existing HTML.
+Rendering content dynamically helps avoid repetitive code and makes web development more efficient. Let's explore how to append content dynamically using `.innerHTML += `, which allows for the easy addition of new content to existing HTML.
 
 ---
 
