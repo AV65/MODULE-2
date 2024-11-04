@@ -31,20 +31,39 @@ We have provided a Figma design template for your Hotel website. Please follow t
 
 ### Project Breakdown:
 
-1. **Create a repo on GitHub with an appropriate name**
-2. **Create a development branch and make it the default branch on GitHub**
-3. **Clone the repo to your local repository**
-4. **Open the Figma design**
-5. **NOTE: You are to implement the main_mobile and main_mobile_menu ONLY**
-6. **Implement the Figma design from scratch using your favorite IDE.**
-7. **Make as many commits as you progress in your implementation.**
-8. **Remember to use HTML semantics as much as possible**
-9. **Remember to create feature branches as specified by GitFlow**
-10. **Add a professional READ ME file to the project**
-11. **Deploy the project on Render.com**
-12. **When you are done, create a Pull Request with professional messages and submit the project using this [LINK](https://elevatehercohort.com.ng/submission/)**
-13. **Await your code rerview and make changes where applicable**
-14. **When project is approved, merge into dev branch**
+---
+
+1. **Create a GitHub repository**: Set up a new repository with an appropriate and descriptive name.
+
+2. **Set up a development branch**: Create a development branch and set it as the default branch on GitHub.
+
+3. **Clone the repository**: Clone the repository to your local environment to start working.
+
+4. **Open the Figma design**: Review the Figma file provided for reference.
+
+5. **Scope of Implementation**: You are to implement only the *main_mobile* and *main_mobile_menu* sections from the Figma design.
+
+6. **Develop the design from scratch**: Use your preferred IDE to implement the Figma design.
+
+7. **Commit frequently**: Make frequent commits to document your progress throughout the implementation.
+
+8. **Use HTML semantics**: Incorporate HTML semantic elements wherever possible to enhance code readability and accessibility.
+
+9. **Follow GitFlow principles**: Create feature branches for each new component or feature as specified by GitFlow.
+
+10. **Create a Loom video**: Record a Loom video of at least 4 minutes, with your face visible as you share your screen. Explain each component and how they interconnect. Note that the code will not be reviewed if the video does not meet the minimum requirements.
+
+11. **Add a professional README file**: Update the README file for the project, including the link to your Loom recording and the Render.com deployment.
+
+12. **Deploy the project**: Deploy your project on Render.com and ensure it is accessible.
+
+13. **Submit your work**: Create a Pull Request with a professional title and description, then submit the project using this [LINK](https://elevatehercohort.com.ng/submission/).
+
+14. **Await code review**: Once submitted, await feedback on your code and make adjustments where necessary.
+
+15. **Merge approved code**: After receiving approval, merge your changes into the development branch.
+
+--- 
 
 *Remember, you have a MAXIMUM of 3 code reviews per project*
 

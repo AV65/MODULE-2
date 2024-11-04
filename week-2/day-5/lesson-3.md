@@ -34,20 +34,39 @@ https://www.themealdb.com/api/json/v1/1/search.php?s=chicken
 
 ### Project Breakdown:
 
-1. **Create a repo on GitHub with an appropriate name**.
-2. **Create a development branch and make it the default branch on GitHub**.
-3. **Clone the repo to your local machine**.
-4. **Design the layout and wireframe of your website**.
-5. **Use HTML, CSS, and JavaScript to structure your website**.
-6. **Fetch the meal data from TheMealDB API and dynamically display it on your website**
-7. **Make as many commits as you progress in your implementation.**
-8. **Remember to use HTML semantics as much as possible**
-9. **Remember to create feature branches as specified by GitFlow**
-10. **Add a professional READ ME file to the project**
-11. **Deploy the project on Render.com**
-12. **When you are done, create a Pull Request with professional messages and submit the project using this [LINK](https://elevatehercohort.com.ng/submission/)**
-13. **Await your code rerview and make changes where applicable**
-14. **When project is approved, merge into dev branch**
+---
+
+1. **Create a GitHub repository**: Set up a new repository with an appropriate and descriptive name.
+
+2. **Set up a development branch**: Create a development branch and set it as the default branch on GitHub.
+
+3. **Clone the repository**: Clone the repository to your local machine to start working.
+
+4. **Design the layout and wireframe**: Plan and sketch the layout and wireframe for your website.
+
+5. **Develop the website structure**: Use HTML, CSS, and JavaScript to build the structure of your website.
+
+6. **Fetch and display meal data**: Retrieve meal data from TheMealDB API and dynamically display it on your website.
+
+7. **Commit frequently**: Make frequent commits to document your progress throughout the implementation.
+
+8. **Use HTML semantics**: Incorporate HTML semantic elements wherever possible for improved readability and accessibility.
+
+9. **Follow GitFlow principles**: Create feature branches for each new component or feature as specified by GitFlow.
+
+10. **Record a Loom video**: Once the project is complete, record a Loom video (at least 4 minutes) explaining each component of your code and its functionality. Make sure your face is visible in the recording. This video will be reviewed along with your code.
+
+11. **Add a professional README file**: Update the README file with project details, including the link to your Loom video and the Render deployment link.
+
+12. **Deploy the project**: Deploy your project on Render.com and ensure it is accessible.
+
+13. **Submit your work**: Create a Pull Request with a professional title and description, then submit the project using this [LINK](https://elevatehercohort.com.ng/submission/).
+
+14. **Await code review**: Once submitted, await feedback on your code and make adjustments where necessary.
+
+15. **Merge approved code**: After receiving approval, merge your changes into the development branch.
+
+--- 
 
 *Remember, you have a MAXIMUM of 3 code reviews per project*
 
